@@ -779,3 +779,19 @@
 @media (max-width: 640px) {
   .donor-houses { grid-template-columns: minmax(0, 332px); justify-content: center; }
 }
+
+/* Let the mission follow the title even when the title wraps. */
+#top .hero-content {
+  padding-top: clamp(24px, 5vh, 46px);
+}
+
+#top .hero-brand-heading {
+  position: static;
+  margin: 0 0 14px;
+}
+
+@media (max-width: 680px) {
+  #top .hero-brand-heading {
+    font-size: clamp(36px, 8vw, 48px);
+  }
+}

@@ -14,3 +14,6 @@ no car housing pic.png
 
 # Blank public application packets provided by the Trust.
 !assets/documents/applications/*.pdf
+
+# Original Trust presentation linked from the homepage.
+!assets/documents/resources/brief-introduction-to-the-sharon-housing-trust.pdf
