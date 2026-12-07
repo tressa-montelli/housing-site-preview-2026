@@ -512,3 +512,10 @@
   .editorial-split, .editorial-history { grid-template-columns: 1fr; }
   .editorial-split { gap: 0; }
 }
+
+/* About uses an event photograph with its original framing. */
+.about-photography .housing-hero > .housing-hero-image img {
+  display: block;
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
