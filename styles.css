@@ -668,3 +668,91 @@
   .donate-page .donate-intro, .giving-method, .involved-contact { grid-template-columns: minmax(0, 1fr); }
   .giving-photo { max-width: 500px; }
 }
+
+/* Donor names form the masonry of a row of Sharon houses. */
+.donor-neighborhood {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.donor-houses {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(28px, 5vw, 58px) clamp(24px, 4vw, 45px);
+}
+.recognition-house {
+  --mortar: #f5eadc;
+  --roof: #47584c;
+  --gable: #cfab96;
+  --brick: #dfbdab;
+  --brick-alt: #e7cdbd;
+  --gable-height: clamp(57px, 7vw, 88px);
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: minmax(44px, auto);
+  gap: 3px;
+  margin: var(--gable-height) 3px 0;
+  padding: 3px 3px 5px;
+  border-bottom: 3px solid #857365;
+  background: var(--mortar);
+  list-style: none;
+}
+.recognition-house::before, .recognition-house::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  bottom: 100%;
+  height: var(--gable-height);
+  background: var(--roof);
+}
+.recognition-house::before {
+  inset-inline: -5px;
+  clip-path: polygon(50% 0, 100% 93%, 100% 100%, 0 100%, 0 93%);
+}
+.recognition-house::after {
+  inset-inline: 3px;
+  height: calc(var(--gable-height) - 7px);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  background: repeating-linear-gradient(
+    to top, var(--gable) 0 12px, var(--mortar) 12px 14px
+  );
+}
+.recognition-house:nth-child(3n + 2) {
+  --roof: #5a6052;
+  --gable: #c5a991;
+  --brick: #dbc0a7;
+  --brick-alt: #e5ceba;
+}
+.recognition-house:nth-child(3n) {
+  --roof: #6a5246;
+  --gable: #c89f8b;
+  --brick: #dbb7a5;
+  --brick-alt: #e8ccbc;
+}
+.recognition-house li {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  padding: 6px 8px;
+  background: var(--brick);
+  color: #382a24;
+  font: 600 13px/1.28 var(--sans);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.recognition-house li:nth-child(4n + 2), .recognition-house li:nth-child(4n + 3) {
+  background: var(--brick-alt);
+}
+.recognition-house li:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+.donor-neighborhood .donor-house-caption {
+  font-size: 13px;
+  color: #595650;
+}
+@media (max-width: 980px) {
+  .donor-houses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .donor-houses { grid-template-columns: minmax(0, 380px); justify-content: center; }
+}

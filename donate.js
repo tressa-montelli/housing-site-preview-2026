@@ -112,17 +112,6 @@ const donors = [
   { name: "Lindley & Allen Young", category: "financial contribution", type: "couple / household", amountTier: "Up to $999" }
 ];
 
-const donorWall = document.querySelector('#donor-wall');
-const donationUrl = 'https://sharonhousingtrust.com/donate';
-const tierClasses = {
-  "$250,000 and above": "brick-tier-high",
-  "$20,000 to $49,999": "brick-tier-upper",
-  "$10,000 to $19,999": "brick-tier-middle",
-  "$5,000 to $9,999": "brick-tier-standard",
-  "$1,000 to $4,999": "brick-tier-community",
-  "Up to $999": "brick-tier-community"
-};
-
 function seededShuffle(items, seed = 20261027) {
   const result = [...items];
   let state = seed >>> 0;
@@ -137,18 +126,28 @@ function seededShuffle(items, seed = 20261027) {
   return result;
 }
 
-if (donorWall) {
-  seededShuffle(donors).filter(donor => donor.name.trim().toLowerCase() !== 'anonymous').forEach((donor, index) => {
-    const brick = document.createElement('li');
-    const length = donor.name.length;
-    const span = length > 28 ? 3 : length > 16 ? 2 : 1;
-    const tone = (index * 7 + 3) % 6;
-    const categoryClass = donor.category === 'property contribution' ? 'brick-property' : donor.category === 'in-kind contribution' ? 'brick-in-kind' : 'brick-financial';
-    brick.className = `donor-brick donor-tone-${tone} donor-span-${span} ${categoryClass} ${tierClasses[donor.amountTier] || 'brick-tier-community'}`;
-    brick.dataset.category = donor.category;
-    brick.dataset.type = donor.type;
-    brick.dataset.amountTier = donor.amountTier || '';
-    brick.textContent = donor.name;
-    donorWall.append(brick);
-  });
+const neighborhood = document.querySelector('#donor-houses');
+
+if (neighborhood) {
+  const namedDonors = seededShuffle(donors)
+    .filter(donor => donor.name.trim().toLowerCase() !== 'anonymous');
+  const bricksPerHouse = 18;
+  const houseCount = Math.ceil(namedDonors.length / bricksPerHouse);
+
+  for (let index = 0; index < houseCount; index += 1) {
+    // Balance the houses even when the roster changes, keeping the existing order.
+    const start = Math.ceil(index * namedDonors.length / houseCount);
+    const end = Math.ceil((index + 1) * namedDonors.length / houseCount);
+    const house = document.createElement('ul');
+    house.className = 'recognition-house';
+    house.setAttribute('role', 'list');
+    house.setAttribute('aria-label', `Donor names, house ${index + 1} of ${houseCount}`);
+
+    for (const donor of namedDonors.slice(start, end)) {
+      const brick = document.createElement('li');
+      brick.textContent = donor.name;
+      house.append(brick);
+    }
+    neighborhood.append(house);
+  }
 }
