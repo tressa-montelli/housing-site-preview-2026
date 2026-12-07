@@ -384,3 +384,19 @@
 @media(max-width:680px){.application-page-hero{padding:55px 25px 50px}.application-page-hero h1{font-size:43px}.application-jump-links{gap:8px;margin-top:23px}.application-jump-links a{padding:10px 11px;font-size:12px}.application-section-heading{font-size:40px}.application-property-grid{grid-template-columns:1fr;gap:32px}.home-facts{grid-template-columns:1fr 1fr}.home-facts>div{padding:13px 8px 14px 0}.home-facts dd{font-size:19px}.home-ownership-note{grid-template-columns:1fr;gap:15px;margin:34px 0 38px;padding:18px}.home-eligibility,.home-preapply{padding:23px 18px}.income-limits-table{font-size:12px}.income-limits-table th,.income-limits-table td{padding:8px 5px}.nearby-towns-copy .button{max-width:100%;white-space:normal}}
 .hero-content{z-index:2}
 .hero-brand-heading{z-index:3}
+
+/* Pull back the homepage crop and keep the leftmost home in view. */
+#top.hero {
+  height: clamp(500px, 62vw, 700px);
+  min-height: 0;
+}
+
+#top .hero-image {
+  object-position: 18% 47%;
+}
+
+@media (max-width: 680px) {
+  #top.hero {
+    height: clamp(510px, calc(100svh - 72px), 580px);
+  }
+}
