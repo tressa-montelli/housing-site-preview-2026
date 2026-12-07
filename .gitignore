@@ -8,3 +8,6 @@ no car housing pic.png
 
 # Public newsletter and press release originals.
 !assets/documents/news/**/*.pdf
+
+# Adopted Town document linked from Housing in Sharon.
+!assets/documents/resources/sharon-housing-affordability-plan-2022-2027.pdf
