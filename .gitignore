@@ -5,3 +5,6 @@ no car housing pic.png
 
 # Public transparency documents linked from About.
 !assets/documents/*.pdf
+
+# Public newsletter and press release originals.
+!assets/documents/news/**/*.pdf
