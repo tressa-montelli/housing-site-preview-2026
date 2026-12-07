@@ -2,3 +2,6 @@
 *.pdf
 Screenshot*.png
 no car housing pic.png
+
+# Public transparency documents linked from About.
+!assets/documents/*.pdf
