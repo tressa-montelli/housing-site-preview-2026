@@ -461,3 +461,54 @@
 @media (max-width: 540px) {
   .about-roster.officers { grid-template-columns: 1fr; }
 }
+
+/* Editorial About page and document directory. */
+.about-editorial, .document-directory {
+  width: min(100% - 2 * clamp(24px, 5vw, 64px), 1040px);
+  margin-inline: auto;
+}
+.about-editorial { padding-block: clamp(68px, 9vw, 132px); }
+.editorial-section + .editorial-section { margin-top: clamp(66px, 9vw, 126px); }
+.editorial-split, .editorial-history {
+  display: grid;
+  gap: clamp(24px, 6vw, 82px);
+  align-items: start;
+}
+.editorial-split { grid-template-columns: 1fr 1.68fr; }
+.editorial-history { grid-template-columns: 1fr 1.08fr; align-items: center; }
+.editorial-section h2, .document-category h2 {
+  font: 500 clamp(35px, 4.2vw, 52px)/1.08 var(--serif);
+  letter-spacing: -.025em;
+  margin: 0 0 18px;
+}
+.editorial-section p, .document-directory p { color: #55564f; max-width: 65ch; margin: 0 0 15px; }
+.editorial-section p:last-child { margin-bottom: 0; }
+.editorial-disclosure { margin-top: 20px; }
+.editorial-disclosure summary {
+  display: list-item;
+  width: fit-content;
+  min-height: 44px;
+  padding-block: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.editorial-disclosure .about-timeline { border: 0; padding: 0; margin-top: 19px; }
+.editorial-disclosure .about-timeline h3 { font-size: 23px; }
+.about-editorial .about-roster li { border: 0; padding: 5px 0; }
+.about-editorial .officers { gap: 18px 28px; margin: 25px 0 14px; }
+.about-editorial .officers span { display: block; margin-top: 5px; }
+.document-directory { max-width: 850px; padding-block: clamp(50px, 8vw, 104px); }
+.document-directory h1 {
+  font: 500 clamp(42px, 6vw, 70px)/1.06 var(--serif);
+  letter-spacing: -.03em;
+  margin: 22px 0 14px;
+}
+.document-category { margin-top: clamp(42px, 7vw, 72px); }
+.document-category h3 { margin: 20px 0 5px; color: var(--green); font-size: 15px; }
+.document-category .about-documents { margin-bottom: 16px; }
+@media (max-width: 700px) {
+  .editorial-split, .editorial-history { grid-template-columns: 1fr; }
+  .editorial-split { gap: 0; }
+}
