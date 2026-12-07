@@ -562,3 +562,48 @@
 @media (max-width: 700px) {
   .news-feature { grid-template-columns: 1fr; }
 }
+
+/* Project overview and individual project pages. */
+.work-projects h2, .project-story h2 {
+  font: 500 clamp(32px, 4vw, 52px)/1.1 var(--serif);
+  letter-spacing: -.02em;
+  margin: 0 0 18px;
+}
+.work-projects-intro { max-width: 64ch; margin-bottom: clamp(38px, 6vw, 80px); }
+.work-project-row, .project-story-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(24px, 6vw, 84px);
+  align-items: center;
+}
+.work-project-row + .work-project-row { margin-top: clamp(56px, 8vw, 104px); }
+.work-project-row:nth-of-type(even) > figure { order: 1; }
+.work-project-row h3 { font: 500 clamp(30px, 4vw, 49px)/1.12 var(--serif); margin: 0; }
+.work-projects-separate { background: var(--cream); }
+.project-page-hero .project-back { margin-bottom: 24px; }
+.project-page-hero .housing-hero-copy h1 { font-size: clamp(40px, 5.5vw, 69px); }
+.project-page-hero .housing-hero-copy > p:not(.eyebrow) { font: 400 17px/1.7 var(--sans); max-width: 54ch; }
+.project-page-hero .project-figure img { height: auto; }
+.project-page .primary-nav > [aria-current="location"] { color: #8f523e; font-weight: 700; }
+.project-figure { margin: 0; }
+.project-figure img { display: block; width: 100%; height: auto; }
+.project-figure figcaption, .project-source { font-size: 12px; color: #55564f; margin-top: 9px; }
+.project-story { max-width: 1400px; margin: auto; }
+.project-story-section + .project-story-section, .project-disclosure + .project-story-section {
+  margin-top: clamp(52px, 7vw, 94px);
+}
+.project-story-split { align-items: start; }
+.project-prose p { max-width: 69ch; }
+.project-links { padding-left: 20px; }
+.project-links li { margin: 8px 0; }
+.project-links a, .project-prose p a { text-decoration: underline; text-underline-offset: .2em; }
+.project-disclosure { margin-top: 32px; }
+.project-disclosure summary { color: var(--green); font-weight: 700; cursor: pointer; min-height: 44px; padding-block: 10px; }
+.project-disclosure summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.project-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 14px; }
+.project-gallery > figure:only-child { grid-column: 1 / -1; max-width: 560px; }
+.project-next { border-top: 1px solid var(--line); padding-top: 36px; }
+@media (max-width: 700px) {
+  .work-project-row, .project-story-split, .project-gallery { grid-template-columns: 1fr; }
+  .work-project-row:nth-of-type(even) > figure { order: 0; }
+}

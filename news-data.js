@@ -1,5 +1,6 @@
 // Add each new story once below. Use ISO dates (YYYY-MM-DD or YYYY-MM).
 // For season-only issues, leave date null and set issue plus sortPeriod for archive placement.
+// Optional projects tags connect stories to individual project pages.
 const newsEntries = [
   {
     "id": "newsletters-28",
@@ -17,7 +18,10 @@ const newsEntries = [
       "credit": "Photo from the Sharon Housing Trust’s Silver Lake Shores project page."
     },
     "featured": true,
-    "sortPeriod": "2026-11"
+    "sortPeriod": "2026-11",
+    "projects": [
+      "silver-lake"
+    ]
   },
   {
     "id": "newsletters-27",
@@ -128,7 +132,11 @@ const newsEntries = [
     "description": "The Connecticut Housing Finance Authority awarded funding for the North Main Street campus.",
     "url": "assets/documents/news/press/500-000-grant-awarded-for-north-main-street.pdf",
     "publication": "Sharon Housing Trust",
-    "source": "https://img1.wsimg.com/blobby/go/20acc42e-f2e3-4064-a2a9-702f1b085255/Press%20Release%202026.09.18%20CHFA.pdf"
+    "source": "https://img1.wsimg.com/blobby/go/20acc42e-f2e3-4064-a2a9-702f1b085255/Press%20Release%202026.09.18%20CHFA.pdf",
+    "projects": [
+      "rentals",
+      "community-center"
+    ]
   },
   {
     "id": "press-36",
@@ -138,7 +146,10 @@ const newsEntries = [
     "description": "The Trust received construction financing and grant commitments totaling up to $420,000.",
     "url": "assets/documents/news/press/financing-for-silver-lake-shores-house.pdf",
     "publication": "Sharon Housing Trust",
-    "source": "https://img1.wsimg.com/blobby/go/20acc42e-f2e3-4064-a2a9-702f1b085255/Press%20Release%202026.05%20Capital%20for%20Change%20final.pdf"
+    "source": "https://img1.wsimg.com/blobby/go/20acc42e-f2e3-4064-a2a9-702f1b085255/Press%20Release%202026.05%20Capital%20for%20Change%20final.pdf",
+    "projects": [
+      "silver-lake"
+    ]
   },
   {
     "id": "press-39",
@@ -148,7 +159,11 @@ const newsEntries = [
     "description": "The five-year grant supports the North Main Street campus and future operations.",
     "url": "assets/documents/news/press/250-000-grant-from-low-road-foundation.pdf",
     "publication": "Sharon Housing Trust",
-    "source": "https://img1.wsimg.com/blobby/go/b4259b38-0f01-45aa-8acb-9aef3d3d818e/Press%20Release%20December%2018%2C%202025%20(final).pdf"
+    "source": "https://img1.wsimg.com/blobby/go/b4259b38-0f01-45aa-8acb-9aef3d3d818e/Press%20Release%20December%2018%2C%202025%20(final).pdf",
+    "projects": [
+      "rentals",
+      "community-center"
+    ]
   },
   {
     "id": "press-40",
@@ -158,7 +173,11 @@ const newsEntries = [
     "description": "The Trust closed on a $2 million state grant for improvements and expansion on North Main Street.",
     "url": "assets/documents/news/press/sharon-housing-trust-closes-on-major-state-grant.pdf",
     "publication": "Sharon Housing Trust",
-    "source": "https://img1.wsimg.com/blobby/go/b4259b38-0f01-45aa-8acb-9aef3d3d818e/Press%20Release%20December%208%2C%202025.pdf"
+    "source": "https://img1.wsimg.com/blobby/go/b4259b38-0f01-45aa-8acb-9aef3d3d818e/Press%20Release%20December%208%2C%202025.pdf",
+    "projects": [
+      "rentals",
+      "community-center"
+    ]
   },
   {
     "id": "press-46",
@@ -248,7 +267,10 @@ const newsEntries = [
     "description": "The Lakeville Journal covered the Silver Lake Shores groundbreaking near Mudge Pond.",
     "url": "https://lakevillejournal.com/sharon-housing-trust-breaks-ground",
     "publication": "The Lakeville Journal",
-    "source": "https://img1.wsimg.com/blobby/go/20acc42e-f2e3-4064-a2a9-702f1b085255/Press%2C%20Lakeville%20Journal%2010_27_26%20page%201%20story.pdf"
+    "source": "https://img1.wsimg.com/blobby/go/20acc42e-f2e3-4064-a2a9-702f1b085255/Press%2C%20Lakeville%20Journal%2010_27_26%20page%201%20story.pdf",
+    "projects": [
+      "silver-lake"
+    ]
   },
   {
     "id": "media-51",
@@ -258,7 +280,11 @@ const newsEntries = [
     "description": "Coverage of state financing for the North Main Street affordable housing campus.",
     "url": "https://lakevillejournal.com/sharon-housing-project-gets-500k",
     "publication": "The Lakeville Journal",
-    "source": "https://img1.wsimg.com/blobby/go/20acc42e-f2e3-4064-a2a9-702f1b085255/XPress%2C%20Lakeville%20Journal%209_24_26%20page%201%20story.pdf"
+    "source": "https://img1.wsimg.com/blobby/go/20acc42e-f2e3-4064-a2a9-702f1b085255/XPress%2C%20Lakeville%20Journal%209_24_26%20page%201%20story.pdf",
+    "projects": [
+      "rentals",
+      "community-center"
+    ]
   },
   {
     "id": "media-49",
