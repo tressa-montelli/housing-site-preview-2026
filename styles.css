@@ -671,28 +671,28 @@
 
 /* Donor names form the masonry of a row of Sharon houses. */
 .donor-neighborhood {
-  max-width: 1120px;
+  max-width: 1030px;
   margin: 0 auto;
 }
 .donor-houses {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(28px, 5vw, 58px) clamp(24px, 4vw, 45px);
+  gap: clamp(20px, 3vw, 34px) clamp(16px, 2.5vw, 29px);
 }
 .recognition-house {
   --mortar: #f5eadc;
-  --roof: #47584c;
-  --gable: #cfab96;
-  --brick: #dfbdab;
-  --brick-alt: #e7cdbd;
-  --gable-height: clamp(57px, 7vw, 88px);
+  --roof: #465747;
+  --gable: #a5ad94;
+  --brick: #b9c4ab;
+  --brick-alt: #ccd4be;
+  --gable-height: clamp(49px, 5.8vw, 70px);
   position: relative;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-auto-rows: minmax(44px, auto);
-  gap: 3px;
+  grid-auto-rows: minmax(36px, auto);
+  gap: 2px;
   margin: var(--gable-height) 3px 0;
-  padding: 3px 3px 5px;
+  padding: 2px 2px 3px;
   border-bottom: 3px solid #857365;
   background: var(--mortar);
   list-style: none;
@@ -717,26 +717,49 @@
     to top, var(--gable) 0 12px, var(--mortar) 12px 14px
   );
 }
-.recognition-house:nth-child(3n + 2) {
-  --roof: #5a6052;
-  --gable: #c5a991;
-  --brick: #dbc0a7;
-  --brick-alt: #e5ceba;
+/* Terracotta. */
+.recognition-house:nth-child(6n + 2) {
+  --roof: #774d43;
+  --gable: #c38e7d;
+  --brick: #daa492;
+  --brick-alt: #e7b9a8;
 }
-.recognition-house:nth-child(3n) {
-  --roof: #6a5246;
-  --gable: #c89f8b;
-  --brick: #dbb7a5;
-  --brick-alt: #e8ccbc;
+/* Golden sandstone. */
+.recognition-house:nth-child(6n + 3) {
+  --roof: #6a563b;
+  --gable: #c8ae77;
+  --brick: #dcc493;
+  --brick-alt: #ead6ad;
+}
+/* Slate blue. */
+.recognition-house:nth-child(6n + 4) {
+  --roof: #414f62;
+  --gable: #8f9eb3;
+  --brick: #b0bfd1;
+  --brick-alt: #c5d0de;
+}
+/* Heather. */
+.recognition-house:nth-child(6n + 5) {
+  --roof: #645366;
+  --gable: #aa96ac;
+  --brick: #c6b4c8;
+  --brick-alt: #d8cadb;
+}
+/* Weathered taupe. */
+.recognition-house:nth-child(6n + 6) {
+  --roof: #625c50;
+  --gable: #a99c88;
+  --brick: #c3b8a5;
+  --brick-alt: #d6cbbc;
 }
 .recognition-house li {
   display: grid;
   place-items: center;
   min-width: 0;
-  padding: 6px 8px;
+  padding: 3px 5px;
   background: var(--brick);
   color: #382a24;
-  font: 600 13px/1.28 var(--sans);
+  font: 600 14px/1.23 var(--sans);
   text-align: center;
   overflow-wrap: anywhere;
 }
@@ -754,5 +777,5 @@
   .donor-houses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
-  .donor-houses { grid-template-columns: minmax(0, 380px); justify-content: center; }
+  .donor-houses { grid-template-columns: minmax(0, 332px); justify-content: center; }
 }
