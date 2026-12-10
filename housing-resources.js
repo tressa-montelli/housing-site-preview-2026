@@ -8,6 +8,8 @@
     source.searchParams.set('autoplay', '1');
     source.searchParams.set('mute', userInitiated ? '0' : '1');
     source.searchParams.set('playsinline', '1');
+    source.searchParams.set('cc_load_policy', '1');
+    source.searchParams.set('cc_lang_pref', 'en');
     player.src = source.href;
     player.title = 'Housing Our Neighbors: Creating Affordable Housing in Rural Connecticut';
     player.referrerPolicy = 'strict-origin-when-cross-origin';
