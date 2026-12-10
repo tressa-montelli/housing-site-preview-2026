@@ -73,7 +73,7 @@
 .our-work-page .support-actions { flex-wrap: wrap; }
 .our-approach{background:var(--white)}
 .our-approach-inner {
-  max-width: 720px;
+  max-width: 940px;
   margin-inline: auto;
 }
 .our-approach-inner .section-label {
@@ -671,7 +671,7 @@
   letter-spacing: -.02em;
   margin: 0 0 18px;
 }
-.work-projects-intro { max-width: 64ch; margin-bottom: var(--space-group); }
+.work-projects-intro { margin-bottom: clamp(20px, 3vw, 34px); }
 .work-project-row, .project-story-split {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
@@ -682,6 +682,23 @@
 .work-project-row:nth-of-type(even) > figure { order: 1; }
 .work-project-row h3 { font:500 var(--feature-size)/1.12 var(--serif); margin: 0; }
 .work-projects-separate { border-top: 1px solid var(--line); }
+
+.our-work-page main > :is(.work-page-hero, .our-approach, .work-projects, .support) {
+  padding-block: clamp(26px, 4vw, 44px);
+}
+.work-page-hero > .housing-hero-image {
+  width: min(90%, 420px);
+  justify-self: center;
+}
+.our-work-page .work-project-row + .work-project-row {
+  margin-top: clamp(28px, 4vw, 44px);
+}
+@media (max-width: 680px) {
+  .work-page-hero > .housing-hero-image {
+    width: min(100%, 420px);
+    justify-self: start;
+  }
+}
 .project-page-hero .project-back { margin-bottom: 24px; }
 .project-page-hero .housing-hero-copy > p:not(.eyebrow) { font: 400 17px/1.7 var(--sans); max-width: 54ch; }
 .project-page-hero .project-figure img { height: auto; }
@@ -707,6 +724,32 @@
 @media (max-width: 700px) {
   .work-project-row, .project-story-split, .project-gallery { grid-template-columns: 1fr; }
   .work-project-row:nth-of-type(even) > figure { order: 0; }
+}
+
+.our-work-page #north-main > .work-project-row {
+  gap: clamp(14px, 3.5vw, 36px);
+  align-items: start;
+}
+.our-work-page #north-main .project-figure {
+  width: 100%;
+  max-width: 300px;
+}
+.our-work-page .work-project-row > div > .eyebrow {
+  font-size: 13px;
+}
+.our-work-page #north-main .work-project-row .eyebrow {
+  margin-bottom: 10px;
+}
+.our-work-page #north-main .work-project-row h3 + p {
+  margin-block: 10px 12px;
+}
+@media (width > 700px) {
+  .our-work-page #north-main > .work-project-row {
+    grid-template-columns: min(38%, 300px) minmax(0, 1fr);
+  }
+  .our-work-page #north-main > .work-project-row:nth-of-type(even) {
+    grid-template-columns: minmax(0, 1fr) min(38%, 300px);
+  }
 }
 
 /* Compact section spacing on Housing in Sharon. */
@@ -1037,19 +1080,23 @@
 }
 .silver-lake-intro {
   max-width: 60ch;
-  margin: 0 auto 18px;
+  margin: 0 auto 10px;
   text-align: center;
 }
-.silver-lake-intro .eyebrow { margin-bottom: 12px; }
+.silver-lake-intro .eyebrow { margin-bottom: 6px; }
 .silver-lake-intro h3 + p {
-  margin: 10px 0 8px;
-  line-height: 1.5;
+  margin: 6px 0 4px;
+  line-height: 1.45;
 }
-.silver-lake-gallery-full {
+.silver-lake-gallery-next {
   display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
   background: var(--cream);
+  cursor: pointer;
 }
-.silver-lake-gallery-full img {
+.silver-lake-gallery-next img {
   aspect-ratio: 5 / 3;
   object-fit: contain;
 }
@@ -1068,15 +1115,17 @@
   max-width: 540px;
   margin: 12px auto 0;
 }
-.silver-lake-gallery-thumbnails a {
+.silver-lake-gallery-thumbnails button {
   display: block;
+  width: 100%;
+  cursor: pointer;
   aspect-ratio: 1;
   padding: 2px;
   border: 1px solid var(--line);
   background: var(--white);
 }
-.silver-lake-gallery-thumbnails a[aria-current="true"] { border: 2px solid var(--green); }
-.silver-lake-gallery-thumbnails a:hover { border-color: var(--green); }
+.silver-lake-gallery-thumbnails button[aria-current="true"] { border: 2px solid var(--green); }
+.silver-lake-gallery-thumbnails button:hover { border-color: var(--green); }
 .silver-lake-gallery-thumbnails img {
   display: block;
   width: 100%;
@@ -1086,16 +1135,3 @@
 @media (max-width: 380px) {
   .silver-lake-gallery-thumbnails { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
-
-.silver-lake-gallery-playback:not([hidden]) {
-  display: block;
-  margin: 0 0 8px auto;
-  padding: 6px 12px;
-  border: 1px solid var(--green);
-  border-radius: 4px;
-  background: transparent;
-  color: var(--green);
-  font: 600 13px/1.3 var(--sans);
-  cursor: pointer;
-}
-.silver-lake-gallery-playback:hover { background: var(--cream); }

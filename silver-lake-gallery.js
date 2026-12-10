@@ -1,18 +1,17 @@
 (() => {
   const gallery = document.querySelector('[data-silver-lake-gallery]');
-  const fullImageLink = gallery.querySelector('.silver-lake-gallery-full');
-  const image = fullImageLink.querySelector('img');
+  const nextButton = gallery.querySelector('.silver-lake-gallery-next');
+  const image = nextButton.querySelector('img');
   const caption = gallery.querySelector('figcaption');
   const captionLabel = gallery.querySelector('.silver-lake-caption-label');
   const captionText = gallery.querySelector('.silver-lake-caption-text');
   const thumbnails = gallery.querySelector('.silver-lake-gallery-thumbnails');
-  const slides = [...thumbnails.querySelectorAll('a')];
-  const playback = gallery.querySelector('.silver-lake-gallery-playback');
+  const slides = [...thumbnails.querySelectorAll('button')];
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let selected = slides.find((slide) => slide.hasAttribute('aria-current'));
-  let playing = !reducedMotion.matches;
   let inView = false;
   let hovered = false;
+  let keyboardFocus = false;
   let timer;
 
   function selectSlide(slide) {
@@ -20,33 +19,34 @@
     selected.removeAttribute('aria-current');
     slide.setAttribute('aria-current', 'true');
     selected = slide;
-    fullImageLink.href = slide.href;
     image.alt = slide.dataset.alt;
-    image.src = slide.href;
+    image.src = slide.dataset.src;
     captionLabel.textContent = slide.dataset.captionLabel || '';
     captionLabel.hidden = !slide.dataset.captionLabel;
     captionText.textContent = slide.dataset.caption;
   }
 
-  function updatePlayback() {
-    clearInterval(timer);
-    playback.textContent = playing ? 'Pause slideshow' : 'Play slideshow';
-
-    const running = playing && inView && !hovered && !document.hidden;
-    caption.setAttribute('aria-live', running ? 'off' : 'polite');
-    if (running) {
-      timer = setInterval(() => {
-        const next = (slides.indexOf(selected) + 1) % slides.length;
-        selectSlide(slides[next]);
-      }, 3000);
-    }
+  function advanceSlide() {
+    const next = (slides.indexOf(selected) + 1) % slides.length;
+    selectSlide(slides[next]);
   }
 
-  thumbnails.addEventListener('click', (event) => {
-    const thumbnail = event.target.closest('a');
-    if (!thumbnail || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  function updatePlayback() {
+    clearInterval(timer);
+    const running = !reducedMotion.matches && inView && !hovered && !keyboardFocus && !document.hidden;
+    caption.setAttribute('aria-live', running ? 'off' : 'polite');
+    if (running) timer = setInterval(advanceSlide, 3000);
+  }
 
-    event.preventDefault();
+  nextButton.addEventListener('click', () => {
+    advanceSlide();
+    updatePlayback();
+  });
+
+  thumbnails.addEventListener('click', (event) => {
+    const thumbnail = event.target.closest('button');
+    if (!thumbnail) return;
+
     selectSlide(thumbnail);
     updatePlayback();
   });
@@ -59,23 +59,21 @@
 
   gallery.addEventListener('pointerenter', updateHover);
   gallery.addEventListener('pointerleave', updateHover);
-
-  playback.addEventListener('click', () => {
-    playing = !playing;
+  gallery.addEventListener('focusin', (event) => {
+    keyboardFocus = event.target.matches(':focus-visible');
+    updatePlayback();
+  });
+  gallery.addEventListener('focusout', (event) => {
+    if (gallery.contains(event.relatedTarget)) return;
+    keyboardFocus = false;
     updatePlayback();
   });
   document.addEventListener('visibilitychange', updatePlayback);
-  reducedMotion.addEventListener('change', (event) => {
-    if (!event.matches) return;
-    playing = false;
-    updatePlayback();
-  });
+  reducedMotion.addEventListener('change', updatePlayback);
 
   const visibility = new IntersectionObserver(([entry]) => {
     inView = entry.intersectionRatio >= 0.25;
     updatePlayback();
   }, { threshold: 0.25 });
-  visibility.observe(fullImageLink);
-  playback.hidden = false;
-  updatePlayback();
+  visibility.observe(nextButton);
 })();
