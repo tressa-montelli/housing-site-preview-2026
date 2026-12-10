@@ -1,0 +1,17 @@
+.about-intro-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 701px) {
+  #who-we-are {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  #who-we-are {
+    row-gap: 20px;
+  }
+}

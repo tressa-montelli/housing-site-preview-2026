@@ -2,16 +2,25 @@
   const frame = document.querySelector('[data-housing-film]');
   const button = frame.querySelector('button');
 
-  button.addEventListener('click', () => {
+  function loadPlayer(userInitiated) {
     const player = document.createElement('iframe');
-    player.src = 'https://www.youtube-nocookie.com/embed/r1uZlnxE7xQ';
+    const source = new URL('https://www.youtube-nocookie.com/embed/r1uZlnxE7xQ');
+    source.searchParams.set('autoplay', '1');
+    source.searchParams.set('mute', userInitiated ? '0' : '1');
+    source.searchParams.set('playsinline', '1');
+    player.src = source.href;
     player.title = 'Housing Our Neighbors: Creating Affordable Housing in Rural Connecticut';
     player.referrerPolicy = 'strict-origin-when-cross-origin';
-    player.allow = 'encrypted-media; picture-in-picture; fullscreen';
+    player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     player.allowFullscreen = true;
     frame.replaceChildren(player);
-    player.focus();
-  }, { once: true });
+    if (userInitiated) player.focus();
+  }
 
-  button.hidden = false;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    button.hidden = false;
+    button.addEventListener('click', () => loadPlayer(true), { once: true });
+  } else {
+    loadPlayer(false);
+  }
 })();

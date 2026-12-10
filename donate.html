@@ -11,7 +11,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=editorial-consistency-1">
+  <link rel="stylesheet" href="styles.css?v=combined-donate">
+  <link rel="stylesheet" href="footer-layout.css">
 </head>
 <body class="donate-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -20,7 +21,7 @@
       <a class="brand" href="index.html#top" aria-label="Sharon Housing Trust home"><img src="assets/sharon-housing-trust-logo.png?v=20261124" alt="Sharon Housing Trust"></a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
       <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
-        <a href="index.html#top">Home</a><a href="about.html">About Us</a><a href="housing-in-sharon.html">Housing in Sharon</a><a href="our-work.html">Our Work</a><a href="apply-for-housing.html">Apply for Housing</a><a href="get-involved.html">Get Involved</a><a href="news.html">News</a><a href="annual-appeal.html">Annual Appeal</a><a class="button button-small" href="donate.html" aria-current="page">Donate <span aria-hidden="true">↗</span></a>
+        <a href="index.html#top">Home</a><a href="about.html">About Us</a><a href="housing-in-sharon.html">Housing in Sharon</a><a href="our-work.html">Our Work</a><a href="apply-for-housing.html">Apply for Housing</a><a href="get-involved.html">Get Involved</a><a href="news.html">News</a><a href="our-donors.html">Our Donors</a><a class="button button-small" href="donate.html" aria-current="page">Donate <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
@@ -33,54 +34,49 @@
         <a class="button" href="https://www.paypal.com/donate?hosted_button_id=YWB6X2V285USC">Donate Now with PayPal <span aria-hidden="true">↗</span></a>
         <p class="donate-method-note">Sharon Housing Trust, Inc. is a 501(c)(3) nonprofit organization. Federal Tax ID: 54-2177672. Your donations will be tax-deductible.</p>
       </div>
-      <figure class="giving-photo">
-        <img src="assets/photos/projects/community-center-rear.png" alt="Rear exterior of the former Sharon community center" fetchpriority="high">
-        <figcaption>The former Sharon community center. Photo from the Trust’s Donate page.</figcaption>
-      </figure>
     </section>
 
-    <section class="giving-methods section-pad" id="ways-to-give" aria-labelledby="giving-methods-title">
-      <h2 id="giving-methods-title">Other ways to give</h2>
-      <div class="giving-method">
-        <h3>Check</h3>
-        <div>
-          <p>You can mail us a check using the name and mailing address below.</p>
-          <address>Sharon Housing Trust, Inc.<br>P.O. Box 1168<br>Sharon, CT 06069</address>
-        </div>
-      </div>
-      <div class="giving-method">
-        <h3>Stock and securities</h3>
-        <div>
-          <p>You can make a donation of securities to us. You can do this through the Berkshire Taconic Community Foundation, by filling out a form that either the Foundation or we can send to you upon request.</p>
-          <p>Then, with the form in hand, but before transferring any securities, contact the Foundation at <a href="tel:+14132290370">413-229-0370</a> or <a href="mailto:finance@berkshiretaconic.org">finance@berkshiretaconic.org</a>, or us at <a href="tel:+19178822727">917-882-2727</a> or <a href="mailto:info@sharonhousingtrust.com">info@sharonhousingtrust.com</a>, to finalize the donation.</p>
-        </div>
-      </div>
-      <div class="giving-method">
-        <h3>Property</h3>
-        <div><p>You can donate property to us. A donation of developed or undeveloped land would provide you with a charitable deduction based on its appraised value. To discuss a possible donation of property, please call us at <a href="tel:+19178822727">917-882-2727</a> or email us at <a href="mailto:info@sharonhousingtrust.com">info@sharonhousingtrust.com</a>.</p></div>
-      </div>
-      <div class="giving-method">
-        <h3>Services and other contributions</h3>
-        <div><p>Donations of services are also gratefully accepted. To discuss a possible donation of services, please call us at <a href="tel:+19178822727">917-882-2727</a> or email us at <a href="mailto:info@sharonhousingtrust.com">info@sharonhousingtrust.com</a>.</p></div>
+    <section class="annual-appeal-intro section-pad" id="annual-appeal" aria-labelledby="appeal-title">
+      <div class="donate-intro-copy">
+        <p class="eyebrow">Sharon Housing Trust</p>
+        <h2 id="appeal-title">2026 Annual Appeal</h2>
+        <h3>Help Keep Sharon a Place for Everyone</h3>
+        <p>A thriving community is one where people of all ages, backgrounds, and income levels have the opportunity to call it home.</p>
+        <p>Through our Annual Appeal, Sharon Housing Trust invites you to join us in supporting affordable housing opportunities and preserving the welcoming, diverse community that makes Sharon so special.</p>
+        <a class="button" href="https://www.paypal.com/donate/?hosted_button_id=STNRH8NM69HXE" target="_blank" rel="noopener noreferrer">Donate to Our Annual Appeal <span aria-hidden="true">↗</span></a>
+        <p class="donate-method-note">Thank you for your generosity and continued support of Sharon Housing Trust.</p>
       </div>
     </section>
 
-    <section class="donor-recognition section-pad" aria-labelledby="donor-wall-title">
-      <div class="donor-heading">
-        <div>
-          <p class="eyebrow">With gratitude</p>
-          <h2 id="donor-wall-title">Built With Our Community</h2>
+    <details class="giving-methods section-pad" aria-labelledby="giving-methods-title">
+      <summary>
+        <h2 id="giving-methods-title">Other ways to give</h2>
+      </summary>
+      <div id="ways-to-give">
+        <div class="giving-method">
+          <h3>Check</h3>
+          <div>
+            <p>You can mail us a check using the name and mailing address below.</p>
+            <address>Sharon Housing Trust, Inc.<br>P.O. Box 1168<br>Sharon, CT 06069</address>
+          </div>
         </div>
-        <div class="donor-heading-copy">
-          <p>We are grateful to the individuals, families, and organizations helping make affordable housing possible in Sharon.</p>
-          <p class="donor-placeholder-note">Recognized contributors listed through August 31, 2026.</p>
+        <div class="giving-method">
+          <h3>Stock and securities</h3>
+          <div>
+            <p>You can make a donation of securities to us. You can do this through the Berkshire Taconic Community Foundation, by filling out a form that either the Foundation or we can send to you upon request.</p>
+            <p>Then, with the form in hand, but before transferring any securities, contact the Foundation at <a href="tel:+14132290370">413-229-0370</a> or <a href="mailto:finance@berkshiretaconic.org">finance@berkshiretaconic.org</a>, or us at <a href="tel:+19178822727">917-882-2727</a> or <a href="mailto:info@sharonhousingtrust.com">info@sharonhousingtrust.com</a>, to finalize the donation.</p>
+          </div>
+        </div>
+        <div class="giving-method">
+          <h3>Property</h3>
+          <div><p>You can donate property to us. A donation of developed or undeveloped land would provide you with a charitable deduction based on its appraised value. To discuss a possible donation of property, please call us at <a href="tel:+19178822727">917-882-2727</a> or email us at <a href="mailto:info@sharonhousingtrust.com">info@sharonhousingtrust.com</a>.</p></div>
+        </div>
+        <div class="giving-method">
+          <h3>Services and other contributions</h3>
+          <div><p>Donations of services are also gratefully accepted. To discuss a possible donation of services, please call us at <a href="tel:+19178822727">917-882-2727</a> or email us at <a href="mailto:info@sharonhousingtrust.com">info@sharonhousingtrust.com</a>.</p></div>
         </div>
       </div>
-      <figure class="donor-neighborhood" aria-labelledby="donor-wall-title">
-        <div class="donor-houses" id="donor-houses"></div>
-        <figcaption class="donor-house-caption">Every name is part of the structure. Your gift can help build what comes next.</figcaption>
-      </figure>
-    </section>
+    </details>
 
     <section class="donate-closing">
       <div><p class="eyebrow eyebrow-light">Thank you</p><h2>Every act of support helps move this work forward.</h2><p><a class="text-link light-link" href="#ways-to-give">See other ways to give</a></p></div>
@@ -88,25 +84,26 @@
     </section>
   </main>
   <footer class="site-footer">
-    <div class="footer-main">
-      <div class="footer-brand"><a href="index.html#top"><img src="assets/sharon-housing-trust-logo.png?v=20261124" alt="Sharon Housing Trust"></a><p>Creating and preserving affordable housing in Sharon, Connecticut.</p></div>
-      <div class="footer-links"><p class="footer-title">Explore</p><a href="index.html#top">Home</a><a href="about.html">About Us</a><a href="housing-in-sharon.html">Housing in Sharon</a><a href="our-work.html">Our Work</a><a href="apply-for-housing.html">Apply for Housing</a><a href="get-involved.html">Get Involved</a><a href="news.html">News</a><a href="annual-appeal.html">Annual Appeal</a><a href="donate.html" aria-current="page">Donate</a></div>
-      <div class="footer-contact">
-        <p class="footer-title">Contact the Trust</p>
-        <address>
-          <strong>Sharon Housing Trust, Inc.</strong><br>
-          P.O. Box 1168, Sharon, CT 06069<br>
-          <a href="tel:+19178822727">917-882-2727</a><br>
-          <a href="mailto:info@sharonhousingtrust.com">info@sharonhousingtrust.com</a>
-        </address>
-        <p>501(c)(3) nonprofit organization<br>Federal Tax ID: 54-2177672</p>
-        <a href="organizational-documents.html">Transparency &amp; Accountability</a>
+    <div class="footer-main footer-layout">
+      <div class="footer-identity">
+        <div class="footer-brand"><a href="index.html#top"><img src="assets/sharon-housing-trust-logo.png?v=20261124" alt="Sharon Housing Trust"></a><p>Creating and preserving affordable housing in Sharon, Connecticut.</p></div>
+        <div class="footer-contact">
+          <p class="footer-title">Contact the Trust</p>
+          <address>
+            <strong>Sharon Housing Trust, Inc.</strong><br>
+            P.O. Box 1168, Sharon, CT 06069<br>
+            <a href="tel:+19178822727">917-882-2727</a><br>
+            <a href="mailto:info@sharonhousingtrust.com">info@sharonhousingtrust.com</a>
+          </address>
+          <p>501(c)(3) nonprofit organization<br>Federal Tax ID: 54-2177672</p>
+          <a href="organizational-documents.html">Transparency &amp; Accountability</a>
+        </div>
       </div>
+      <div class="footer-links"><p class="footer-title">Explore</p><a href="index.html#top">Home</a><a href="about.html">About Us</a><a href="housing-in-sharon.html">Housing in Sharon</a><a href="our-work.html">Our Work</a><a href="apply-for-housing.html">Apply for Housing</a><a href="get-involved.html">Get Involved</a><a href="news.html">News</a><a href="our-donors.html">Our Donors</a><a href="donate.html" aria-current="page">Donate</a></div>
       <div class="footer-news"><p class="footer-title">Stay connected</p><p>Join the mailing list for occasional updates about affordable housing in Sharon.</p><a class="text-link" href="https://sharonhousingtrust.com/subscribe">Join the mailing list <span aria-hidden="true">↗</span></a></div>
     </div>
     <div class="footer-bottom"><span>© 2026 Sharon Housing Trust</span><span>Affordable homes. A stronger community.</span><span class="preview-indicator">Website Preview — Not Yet Publicly Launched</span></div>
   </footer>
   <script src="script.js?v=phase-2"></script>
-  <script src="donate.js?v=donor-houses"></script>
 </body>
 </html>

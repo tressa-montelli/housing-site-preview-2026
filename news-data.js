@@ -15,7 +15,7 @@ const newsEntries = [
     "image": {
       "src": "assets/photos/projects/silver-lake-foundation.jpeg",
       "alt": "New concrete foundation at the Silver Lake Shores building site",
-      "credit": "Photo from the Sharon Housing Trust’s Silver Lake Shores project page."
+      "credit": "New foundation at 160 Silver Lake Shores Road."
     },
     "featured": true,
     "sortPeriod": "2026-11",
@@ -36,7 +36,7 @@ const newsEntries = [
     "image": {
       "src": "assets/photos/projects/community-center-sunny-exterior.jpg",
       "alt": "Columned front porch of the former community center on North Main Street",
-      "credit": "Photo from the Sharon Housing Trust’s North Main Street project page."
+      "credit": "Former community center at 99 North Main Street."
     },
     "sortPeriod": "2026-10"
   },

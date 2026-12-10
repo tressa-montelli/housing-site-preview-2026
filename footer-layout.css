@@ -1,0 +1,29 @@
+.footer-layout {
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, .8fr) minmax(0, 1fr);
+}
+
+.footer-identity > :is(.footer-contact, .home-footer-contact) {
+  margin-top: 18px;
+}
+
+.footer-identity .footer-title {
+  margin-bottom: 4px;
+}
+
+@media (max-width: 900px) {
+  .footer-layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 20px;
+  }
+
+  .footer-identity {
+    grid-row: span 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-identity {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+}

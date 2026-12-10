@@ -28,9 +28,9 @@
 @media(max-width:680px){.update-image-render img{height:100%}}
 
 /* Housing in Sharon editorial story page */
-.housing-hero{display:grid;grid-template-columns:.82fr 1.18fr;align-items:center;gap:8%;background:var(--cream);padding:var(--space-intro) var(--page-gutter)}.housing-hero h1{font:500 var(--title-size)/1.04 var(--serif);letter-spacing:-.03em;margin:0 0 22px}.housing-hero-copy>p:not(.eyebrow){font:400 21px/1.45 var(--serif);color:#55564f;margin:0 0 27px;max-width:430px}.housing-hero-image{margin:0;position:relative}.housing-hero-image img{width:100%;height:auto;display:block}.housing-hero-image figcaption{font-size:10px;color:#77766f;letter-spacing:.06em;margin-top:10px}.need-grid{display:grid;grid-template-columns:1fr .74fr;gap:12%;align-items:center}.need-grid h2,.community h2,.prices-intro h2,.snapshot-heading h2,.trust-work-heading h2,.who-trust h2,.looking h2,.ways-heading h2,.community-feedback h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.02em;margin:0 0 24px}.lead-copy,.community-copy>p:not(.eyebrow){font-size:15px;line-height:1.8;color:#5c5d56;max-width:560px}.big-stat{border-left:1px solid #c9c5bb;padding:20px 0 20px 42px;display:flex;flex-direction:column;align-items:flex-start}.big-stat strong,.community-stat>strong{font:500 clamp(82px,11vw,142px)/.85 var(--serif);color:var(--green);letter-spacing:-.05em}.big-stat span,.community-stat>span{font:400 21px/1.35 var(--serif);max-width:310px;margin:20px 0 17px}.big-stat small,.community-stat small{font-size:10px;color:#77766f;line-height:1.5}.community{display:grid;grid-template-columns:1fr .72fr;gap:12%;background:#fff;align-items:center}.community-copy>p:not(.eyebrow){margin:0 0 16px}.community-stat{background:var(--cream);padding:38px 40px}.community-stat>strong{font-size:90px}.community-stat>span{display:block;font-size:18px;margin:13px 0}.income-details{margin-top:24px;border-top:1px solid #c9c5bb;padding-top:15px}.income-details summary{cursor:pointer;font-size:12px;font-weight:700;color:var(--green);list-style:none;display:flex;justify-content:space-between;gap:15px}.income-details summary::-webkit-details-marker{display:none}.income-details summary::after{content:'+';font-size:19px;line-height:1}.income-details[open] summary::after{content:'−'}.income-table-wrap{overflow-x:auto}.income-details table{width:100%;border-collapse:collapse;margin-top:15px;font-size:12px}.income-details caption{text-align:left;font-weight:700;color:var(--green);margin-bottom:8px}.income-details th,.income-details td{text-align:left;padding:8px 5px;border-bottom:1px solid #d8d3ca}.income-details th:last-child,.income-details td:last-child{text-align:right}.table-note{font-size:10px;color:#77766f;line-height:1.5;margin:10px 0 0}.home-prices{background:var(--cream)}.prices-layout{display:grid;grid-template-columns:.68fr 1.32fr;align-items:center;gap:7%}.prices-intro>p{font-size:13px;line-height:1.75;color:#66665f}.price-highlight{border-top:1px solid #c9c5bb;margin-top:32px;padding-top:22px;display:flex;flex-direction:column;align-items:flex-start}.price-highlight strong{font:500 clamp(45px,5vw,68px)/1 var(--serif);color:var(--green);letter-spacing:-.035em}.price-highlight span{font-size:12px;max-width:240px;margin:10px 0}.price-highlight small{font-size:10px;color:#77766f}.price-chart{margin:0;min-width:0}.price-chart svg{display:block;width:100%;height:auto;overflow:visible}.chart-grid line{stroke:#d3cec4;stroke-width:1}.chart-y-labels text,.chart-years text{font-family:var(--sans);fill:#686961;font-size:13px;text-anchor:end}.chart-years text{text-anchor:middle;font-size:11px}.chart-line{fill:none;stroke:var(--green);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.price-chart figcaption{font-size:10px;line-height:1.5;color:#77766f;margin:3px 0 0 9.4%}.market-snapshot{background:var(--green);color:#fff}.snapshot-heading{display:grid;grid-template-columns:1fr .65fr;gap:12%;align-items:end;margin-bottom:var(--space-heading)}.snapshot-heading .eyebrow{color:#e1c1a5}.snapshot-heading h2{margin:0}.snapshot-heading>p{color:#e1e5df;font-size:13px;line-height:1.7;margin:0}.market-panels{display:grid;grid-template-columns:1fr 1fr;gap:38px}.market-panel{border-top:1px solid #819185;padding-top:16px}.market-label{margin:0 0 20px;text-transform:uppercase;font-size:11px;letter-spacing:.14em;color:#e1c1a5;font-weight:700}.market-averages{display:grid;grid-template-columns:1fr 1.15fr;gap:18px;padding-bottom:22px;border-bottom:1px solid #819185}.market-averages div{display:flex;flex-direction:column;gap:5px}.market-averages strong{font:500 clamp(38px,4.5vw,58px)/1 var(--serif);letter-spacing:-.03em}.market-averages span{font-size:11px;color:#e1e5df}.market-thresholds{padding-top:12px}.market-thresholds p{margin:6px 0;color:#e1e5df;font-size:13px}.market-thresholds strong{font:500 22px var(--serif);color:#fff;margin-right:4px}.market-thresholds .market-zero{color:#f0c7ac;font-weight:700}.snapshot-source{font-size:10px;color:#ccd4cd;margin:28px 0 0}.trust-work{background:#fff}.trust-work-heading{display:grid;grid-template-columns:1fr .65fr;gap:10%;align-items:end;margin-bottom:var(--space-heading)}.trust-work-heading h2{max-width:600px;margin:0}.trust-work-heading>p{font-size:13px;line-height:1.7;color:#66665f;margin:0}.project-stories{display:grid;grid-template-columns:repeat(3,1fr);gap:27px}.project-story{min-width:0}.project-photo{display:block;background:var(--cream);overflow:hidden;height:245px;margin-bottom:21px}.project-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}.project-story:first-child .project-photo img{object-position:center 48%}.project-story:nth-child(2) .project-photo img{object-position:center;object-fit:contain}.project-story:hover .project-photo img{transform:scale(1.015)}.project-story-copy .eyebrow{font-size:9px;margin-bottom:10px}.project-story h3{font:500 27px/1.13 var(--serif);margin:0 0 12px}.project-story-copy>p:not(.eyebrow){font-size:12px;line-height:1.65;color:#66665f;min-height:60px;margin:0 0 17px}.project-story .text-link{font-size:11px}.project-cta{margin-top:44px}.who-trust{display:grid;grid-template-columns:1fr 1fr;gap:12%;align-items:center;background:var(--green);color:#fff;padding:75px var(--page-gutter)}.who-trust .eyebrow{color:#e1c1a5}.who-trust h2{font-size:clamp(36px,4vw,52px);margin:0}.who-copy>p{font-size:14px;line-height:1.8;color:#e2e5df;margin:0 0 17px}.who-copy .text-link{margin-top:8px}.looking{display:grid;grid-template-columns:1fr .7fr;gap:12%;align-items:center;background:var(--cream)}.looking h2{font-size:clamp(38px,4.2vw,54px)}.looking-copy>p:not(.eyebrow){font-size:14px;line-height:1.8;color:#5c5d56;max-width:580px;margin:0 0 25px}.looking-copy .button{max-width:100%;text-align:left}.looking-detail{display:flex;flex-direction:column;gap:25px}.income-details-dark{border-color:#c9c5bb;margin-top:0}.sale-plan{border-top:1px solid #c9c5bb;padding-top:21px;display:grid;grid-template-columns:38px 1fr;gap:15px}.sale-plan-mark{font:400 27px var(--serif);color:var(--clay)}.sale-plan .eyebrow{font-size:9px;margin:0 0 8px}.sale-plan p:last-child{font-size:12px;line-height:1.7;color:#5c5d56;margin:0}.ways-to-help{background:#fff}.ways-heading{display:grid;grid-template-columns:1fr .68fr;gap:12%;align-items:end;margin-bottom:var(--space-heading)}.ways-heading h2{margin:0;max-width:590px}.ways-heading>p{font-size:13px;line-height:1.7;color:#66665f;margin:0}.ways-list{border-top:1px solid var(--line)}.ways-list article{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:25px;padding:var(--space-row) 0;border-bottom:1px solid var(--line)}.ways-list h3{font:500 var(--subheading-size)/1.17 var(--serif);margin:0 0 4px}.ways-list article>div p{font-size:12px;line-height:1.6;color:#66665f;margin:0;max-width:620px}.ways-list .text-link{font-size:11px;white-space:nowrap}.community-feedback{display:grid;grid-template-columns:100px 1fr;gap:25px;background:var(--cream);align-items:start}.feedback-mark{font:500 130px/.8 var(--serif);color:#b7c0b2}.community-feedback h2{margin-bottom:14px}.community-feedback>div:last-child>p{font-size:14px;line-height:1.75;color:#5c5d56;max-width:740px}.community-feedback .feedback-note{font-size:11px;color:#77766f}.housing-final-cta .support-inner{max-width:850px}.housing-final-cta .support-actions{gap:24px;flex-wrap:wrap}
+.housing-hero{display:grid;grid-template-columns:.82fr 1.18fr;align-items:center;gap:8%;background:var(--cream);padding:var(--space-intro) var(--page-gutter)}.housing-hero h1{font:500 var(--title-size)/1.04 var(--serif);letter-spacing:-.03em;margin:0 0 22px}.housing-hero-copy>p:not(.eyebrow){font:400 21px/1.45 var(--serif);color:#55564f;margin:0 0 27px;max-width:430px}.housing-hero-image{margin:0;position:relative}.housing-hero-image img{width:100%;height:auto;display:block}.housing-hero-image figcaption{font-size:10px;color:#77766f;letter-spacing:.06em;margin-top:10px}.need-grid{display:grid;grid-template-columns:1fr .74fr;gap:12%;align-items:center}.need-grid h2,.community h2,.prices-intro h2,.snapshot-heading h2,.trust-work-heading h2,.who-trust h2,.looking h2,.ways-heading h2,.community-feedback h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.02em;margin:0 0 24px}.lead-copy,.community-copy>p:not(.eyebrow){font-size:15px;line-height:1.8;color:#5c5d56;max-width:560px}.big-stat{border-left:1px solid #c9c5bb;padding:20px 0 20px 42px;display:flex;flex-direction:column;align-items:flex-start}.big-stat strong,.community-stat>strong{font:500 clamp(82px,11vw,142px)/.85 var(--serif);color:var(--green);letter-spacing:-.05em}.big-stat span,.community-stat>span{font:400 21px/1.35 var(--serif);max-width:310px;margin:20px 0 17px}.big-stat small,.community-stat small{font-size:10px;color:#77766f;line-height:1.5}.community{display:grid;grid-template-columns:1fr .72fr;gap:12%;background:#fff;align-items:center}.community-copy>p:not(.eyebrow){margin:0 0 16px}.community-stat{background:var(--cream);padding:38px 40px}.community-stat>strong{font-size:90px}.community-stat>span{display:block;font-size:18px;margin:13px 0}.income-details{margin-top:24px;border-top:1px solid #c9c5bb;padding-top:15px}.income-details summary{cursor:pointer;font-size:12px;font-weight:700;color:var(--green);list-style:none;display:flex;justify-content:space-between;gap:15px}.income-details summary::-webkit-details-marker{display:none}.income-details summary::after{content:'+';font-size:19px;line-height:1}.income-details[open] summary::after{content:'−'}.income-table-wrap{overflow-x:auto}.income-details table{width:100%;border-collapse:collapse;margin-top:15px;font-size:12px}.income-details caption{text-align:left;font-weight:700;color:var(--green);margin-bottom:8px}.income-details th,.income-details td{text-align:left;padding:8px 5px;border-bottom:1px solid #d8d3ca}.income-details th:last-child,.income-details td:last-child{text-align:right}.table-note{font-size:10px;color:#77766f;line-height:1.5;margin:10px 0 0}.home-prices{background:var(--cream)}.prices-layout{display:grid;grid-template-columns:.68fr 1.32fr;align-items:center;gap:7%}.prices-intro>p{font-size:13px;line-height:1.75;color:#66665f}.price-highlight{border-top:1px solid #c9c5bb;margin-top:32px;padding-top:22px;display:flex;flex-direction:column;align-items:flex-start}.price-chart{margin:0;min-width:0}.price-chart svg{display:block;width:100%;height:auto;overflow:visible}.chart-grid line{stroke:#d3cec4;stroke-width:1}.chart-y-labels text,.chart-years text{font-family:var(--sans);fill:#686961;font-size:13px;text-anchor:end}.chart-years text{text-anchor:middle;font-size:11px}.chart-line{fill:none;stroke:var(--green);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.price-chart figcaption{font-size:10px;line-height:1.5;color:#77766f;margin:3px 0 0 9.4%}.market-snapshot{background:var(--green);color:#fff}.snapshot-heading{margin-bottom:var(--space-heading)}.snapshot-heading .eyebrow{color:#e1c1a5}.snapshot-heading h2{margin:0}.market-panels{display:grid;grid-template-columns:1fr 1fr;gap:38px}.market-panel{border-top:1px solid #819185;padding-top:16px}.market-label{margin:0 0 20px;text-transform:uppercase;font-size:11px;letter-spacing:.14em;color:#e1c1a5;font-weight:700}.market-averages{display:grid;grid-template-columns:1fr 1.15fr;gap:18px;padding-bottom:22px;border-bottom:1px solid #819185}.market-averages div{display:flex;flex-direction:column;gap:5px}.market-averages strong{font:500 clamp(38px,4.5vw,58px)/1 var(--serif);letter-spacing:-.03em}.market-averages span{font-size:11px;color:#e1e5df}.market-thresholds{padding-top:12px}.market-thresholds p{margin:6px 0;color:#e1e5df;font-size:13px}.market-thresholds strong{font:500 22px var(--serif);color:#fff;margin-right:4px}.market-thresholds .market-zero{color:#f0c7ac;font-weight:700}.snapshot-source{font-size:10px;color:#ccd4cd;margin:28px 0 0}.trust-work{background:#fff}.trust-work-heading{display:grid;grid-template-columns:1fr .65fr;gap:10%;align-items:end;margin-bottom:var(--space-heading)}.trust-work-heading h2{max-width:600px;margin:0}.trust-work-heading>p{font-size:13px;line-height:1.7;color:#66665f;margin:0}.project-stories{display:grid;grid-template-columns:repeat(3,1fr);gap:27px}.project-story{min-width:0}.project-photo{display:block;background:var(--cream);overflow:hidden;height:245px;margin-bottom:21px}.project-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}.project-story:first-child .project-photo img{object-position:center 48%}.project-story:nth-child(2) .project-photo img{object-position:center;object-fit:contain}.project-story:hover .project-photo img{transform:scale(1.015)}.project-story-copy .eyebrow{font-size:9px;margin-bottom:10px}.project-story h3{font:500 27px/1.13 var(--serif);margin:0 0 12px}.project-story-copy>p:not(.eyebrow){font-size:12px;line-height:1.65;color:#66665f;min-height:60px;margin:0 0 17px}.project-story .text-link{font-size:11px}.project-cta{margin-top:44px}.who-trust{display:grid;grid-template-columns:1fr 1fr;gap:12%;align-items:center;background:var(--green);color:#fff;padding:75px var(--page-gutter)}.who-trust .eyebrow{color:#e1c1a5}.who-trust h2{font-size:clamp(36px,4vw,52px);margin:0}.who-copy>p{font-size:14px;line-height:1.8;color:#e2e5df;margin:0 0 17px}.who-copy .text-link{margin-top:8px}.looking{display:grid;grid-template-columns:1fr .7fr;gap:12%;align-items:center;background:var(--cream)}.looking h2{font-size:clamp(38px,4.2vw,54px)}.looking-copy>p:not(.eyebrow){font-size:14px;line-height:1.8;color:#5c5d56;max-width:580px;margin:0 0 25px}.looking-copy .button{max-width:100%;text-align:left}.looking-detail{display:flex;flex-direction:column;gap:25px}.income-details-dark{border-color:#c9c5bb;margin-top:0}.sale-plan{border-top:1px solid #c9c5bb;padding-top:21px;display:grid;grid-template-columns:38px 1fr;gap:15px}.sale-plan-mark{font:400 27px var(--serif);color:var(--clay)}.sale-plan .eyebrow{font-size:9px;margin:0 0 8px}.sale-plan p:last-child{font-size:12px;line-height:1.7;color:#5c5d56;margin:0}.ways-to-help{background:#fff}.ways-heading{display:grid;grid-template-columns:1fr .68fr;gap:12%;align-items:end;margin-bottom:var(--space-heading)}.ways-heading h2{margin:0;max-width:590px}.ways-heading>p{font-size:13px;line-height:1.7;color:#66665f;margin:0}.ways-list{border-top:1px solid var(--line)}.ways-list article{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:25px;padding:var(--space-row) 0;border-bottom:1px solid var(--line)}.ways-list h3{font:500 var(--subheading-size)/1.17 var(--serif);margin:0 0 4px}.ways-list article>div p{font-size:12px;line-height:1.6;color:#66665f;margin:0;max-width:620px}.ways-list .text-link{font-size:11px;white-space:nowrap}.community-feedback{display:grid;grid-template-columns:100px 1fr;gap:25px;background:var(--cream);align-items:start}.feedback-mark{font:500 130px/.8 var(--serif);color:#b7c0b2}.community-feedback h2{margin-bottom:14px}.community-feedback>div:last-child>p{font-size:14px;line-height:1.75;color:#5c5d56;max-width:740px}.community-feedback .feedback-note{font-size:11px;color:#77766f}.housing-final-cta .support-inner{max-width:850px}.housing-final-cta .support-actions{gap:24px;flex-wrap:wrap}
 @media(max-width:900px){.housing-hero{grid-template-columns:.85fr 1.15fr;gap:5%;padding-inline:40px}.need-grid,.community,.prices-layout,.looking{gap:7%}.project-stories{gap:19px}.project-photo{height:200px}.project-story h3{font-size:24px}.project-story-copy>p:not(.eyebrow){min-height:85px}.who-trust{gap:7%;padding-left:40px;padding-right:40px}.ways-list article{gap:18px}}
-@media(max-width:680px){.housing-hero{grid-template-columns:1fr;gap:var(--space-heading);padding-inline:25px}.housing-hero-copy>p:not(.eyebrow){font-size:19px}.need-grid,.community,.prices-layout,.snapshot-heading,.trust-work-heading,.who-trust,.looking,.ways-heading{grid-template-columns:1fr;gap:30px}.big-stat{border-left:0;border-top:1px solid #c9c5bb;padding:25px 0 0}.big-stat strong{font-size:100px}.community-stat{padding:28px 24px}.community-stat>strong{font-size:80px}.prices-layout{gap:40px}.price-highlight{margin-top:22px}.price-chart{overflow-x:auto;padding-bottom:5px}.price-chart svg{min-width:620px}.price-chart figcaption{margin-left:58px;min-width:540px}.market-panels{grid-template-columns:1fr;gap:33px}.snapshot-heading{margin-bottom:var(--space-heading)}.market-averages strong{font-size:48px}.project-stories{grid-template-columns:1fr;gap:35px}.project-photo{height:245px}.project-story-copy>p:not(.eyebrow){min-height:0}.trust-work-heading{margin-bottom:var(--space-heading)}.who-trust{padding:62px 25px}.looking{gap:35px}.looking-copy .button{font-size:12px;padding:13px 15px;gap:10px}.ways-heading{margin-bottom:var(--space-heading)}.ways-list article{grid-template-columns:minmax(0,1fr);gap:12px;padding:20px 0}.ways-list article>.text-link{justify-self:start;margin-top:5px}.community-feedback{grid-template-columns:48px 1fr;gap:11px}.feedback-mark{font-size:77px}.community-feedback>div:last-child>p{font-size:13px}.housing-final-cta .support-actions{gap:18px}.housing-final-cta .button{justify-content:center}}
+@media(max-width:680px){.housing-hero{grid-template-columns:1fr;gap:var(--space-heading);padding-inline:25px}.housing-hero-copy>p:not(.eyebrow){font-size:19px}.need-grid,.community,.prices-layout,.trust-work-heading,.who-trust,.looking,.ways-heading{grid-template-columns:1fr;gap:30px}.big-stat{border-left:0;border-top:1px solid #c9c5bb;padding:25px 0 0}.big-stat strong{font-size:100px}.community-stat{padding:28px 24px}.community-stat>strong{font-size:80px}.prices-layout{gap:40px}.price-highlight{margin-top:22px}.market-panels{grid-template-columns:1fr;gap:33px}.snapshot-heading{margin-bottom:var(--space-heading)}.market-averages strong{font-size:48px}.project-stories{grid-template-columns:1fr;gap:35px}.project-photo{height:245px}.project-story-copy>p:not(.eyebrow){min-height:0}.trust-work-heading{margin-bottom:var(--space-heading)}.who-trust{padding:62px 25px}.looking{gap:35px}.looking-copy .button{font-size:12px;padding:13px 15px;gap:10px}.ways-heading{margin-bottom:var(--space-heading)}.ways-list article{grid-template-columns:minmax(0,1fr);gap:12px;padding:20px 0}.ways-list article>.text-link{justify-self:start;margin-top:5px}.community-feedback{grid-template-columns:48px 1fr;gap:11px}.feedback-mark{font-size:77px}.community-feedback>div:last-child>p{font-size:13px}.housing-final-cta .support-actions{gap:18px}.housing-final-cta .button{justify-content:center}}
 
 
 /* Keep the navigation comfortable until the tablet menu takes over. */
@@ -53,9 +53,9 @@
 
 /* New audience pages share the Trust's editorial palette and type scale. */
 .about-intro{background:#fff}
-.about-intro-grid,.our-approach-grid{display:grid;grid-template-columns:1fr .72fr;gap:12%;align-items:start}
-.about-intro-grid h2,.our-approach-grid h2,.collaboration h2,.distinction h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.025em;margin:0}
-.about-intro-grid>div p,.our-approach-grid>p,.collaboration-copy>p:not(.eyebrow),.distinction>div>p:not(.eyebrow){font-size:15px;line-height:1.8;color:#5c5d56;margin:0 0 18px}
+.about-intro-grid{display:grid;grid-template-columns:1fr .72fr;gap:12%;align-items:start}
+.about-intro-grid h2,.our-approach-inner h2,.collaboration h2,.distinction h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.025em;margin:0}
+.about-intro-grid>div p,.collaboration-copy>p:not(.eyebrow),.distinction>div>p:not(.eyebrow){font-size:15px;line-height:1.8;color:#5c5d56;margin:0 0 18px}
 .mission-band{display:grid;grid-template-columns:1fr .8fr;gap:12%;align-items:center;padding:67px var(--page-gutter);background:var(--green);color:#fff}
 .mission-band .eyebrow,.apply-help .eyebrow{color:#e1c1a5}
 .mission-band h2,.apply-help h2{font:500 clamp(37px,4.1vw,54px)/1.06 var(--serif);letter-spacing:-.02em;margin:0}
@@ -70,7 +70,33 @@
 .distinction-mark{font:500 96px/.9 var(--serif);color:#b7c0b2;text-align:center}
 .distinction h2{font-size:clamp(34px,3.6vw,48px)}
 .distinction>div>p:not(.eyebrow){max-width:670px;margin-bottom:0}
+.our-work-page .support-actions { flex-wrap: wrap; }
 .our-approach{background:var(--white)}
+.our-approach-inner {
+  max-width: 720px;
+  margin-inline: auto;
+}
+.our-approach-inner .section-label {
+  justify-content: center;
+  margin-bottom: 12px;
+}
+.our-approach-inner h2 {
+  max-width: 25ch;
+  margin-inline: auto;
+  text-align: center;
+  text-wrap: balance;
+}
+.our-approach-inner .project-figure {
+  margin-top: 22px;
+}
+.our-approach-inner > p {
+  max-width: 65ch;
+  margin: 18px auto 0;
+  color: #5c5d56;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
 .north-main-feature{display:grid;grid-template-columns:1.08fr .92fr;background:#fff;align-items:stretch}
 .north-main-images{display:grid;grid-template-columns:1.05fr .95fr;gap:8px;min-width:0;min-height:590px;background:var(--cream);overflow:hidden}
 .north-main-images img{display:block;width:100%;height:100%;min-width:0;object-fit:cover}
@@ -125,9 +151,10 @@
 .ways-list h3{font:500 var(--subheading-size)/1.17 var(--serif);margin:0 0 5px}
 .ways-list article>div p{font-size:15px;line-height:1.65;color:#66665f;margin:0;max-width:660px}
 .ways-list .text-link{font-size:11px;white-space:nowrap}
-.share-ideas{border-top:1px solid var(--line)}
-.share-ideas h2{font:500 var(--heading-size)/1.09 var(--serif);margin:0 0 14px}
-.share-ideas>div:last-child>p:not(.eyebrow){font-size:14px;line-height:1.75;color:#5c5d56;max-width:760px}
+.share-ideas{border-top:1px solid var(--line);padding-bottom:18px}
+.share-ideas .eyebrow{margin-bottom:10px}
+.share-ideas h2{font:500 var(--heading-size)/1.09 var(--serif);margin:0 0 10px}
+.share-ideas>div:last-child>p:not(.eyebrow){font-size:14px;line-height:1.55;color:#5c5d56;max-width:760px;margin:0 0 10px}
 .share-ideas .feedback-note{font-size:11px;color:#77766f}
 @media(max-width:900px){
   .mission-band{padding-left:40px;padding-right:40px}
@@ -140,7 +167,7 @@
   .ways-list article{gap:18px}
 }
 @media(max-width:680px){
-  .about-intro-grid,.our-approach-grid,.mission-band,.collaboration,.application-grid,.project-detail,.silver-lake-feature{grid-template-columns:1fr;gap:28px}
+  .about-intro-grid,.mission-band,.collaboration,.application-grid,.project-detail,.silver-lake-feature{grid-template-columns:1fr;gap:28px}
   .mission-band{padding:56px 25px}
   .collaboration{gap:24px}
   .collaboration-quote{padding-left:22px}
@@ -185,7 +212,6 @@
 .housing-page .community-stat small{color:#77766f}
 .housing-page .market-snapshot{background:var(--white);color:var(--charcoal)}
 .housing-page .snapshot-heading .eyebrow{color:var(--clay)}
-.housing-page .snapshot-heading>p{color:#5c5d56}
 .housing-page .market-panel{border-color:var(--line)}
 .housing-page .market-label{color:var(--clay)}
 .housing-page .market-averages{border-color:var(--line)}
@@ -220,9 +246,9 @@
 
 
 .donor-recognition{background:var(--white)}
-.donor-heading{display:grid;grid-template-columns:1.05fr .75fr;gap:12%;align-items:end;margin-bottom:var(--space-heading)}
+.donor-heading{margin-bottom:var(--space-heading)}
 .donor-heading h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.025em;margin:0}
-.donor-heading-copy>p:first-child{font:400 20px/1.5 var(--serif);color:#55564f;margin:0 0 13px}
+.donor-heading-copy>p:first-child{font:400 15px/1.6 var(--sans);color:#55564f;max-width:65ch;margin:10px 0 6px}
 .donor-heading-copy .donor-placeholder-note{font-size:10px;color:#85847c;margin:0}
 .donor-wall-frame{max-width:1240px;margin:0 auto;padding:21px;background:#948a7a;border:1px solid #827968;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 5px rgba(48,43,35,.24)}
 .donor-wall-heading,.donor-wall-footer{display:flex;align-items:center;justify-content:space-between;color:#e7dfd2;text-transform:uppercase;letter-spacing:.15em;font-size:9px;padding:0 3px 15px}
@@ -239,11 +265,20 @@
 .donate-closing h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.02em;margin:0 0 12px}
 .donate-closing>div>p:last-child{font-size:13px;color:#e2e5df;margin:0}
 .donate-closing .button{white-space:nowrap}
-.annual-appeal-intro .donate-intro-copy h2{font:500 var(--feature-size)/1.12 var(--serif);letter-spacing:-.02em;max-width:680px;margin:0 0 20px}
+.annual-appeal-intro{background:var(--white);border-bottom:1px solid var(--line)}
+.annual-appeal-intro h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.025em;margin:0 0 12px}
+.annual-appeal-intro h3{font:500 var(--subheading-size)/1.2 var(--serif);letter-spacing:-.02em;margin:0 0 16px}
+.donors-intro{background:var(--cream)}
+.donors-intro h1{font:500 var(--title-size)/1.04 var(--serif);letter-spacing:-.035em;margin:0 0 var(--space-heading)}
 .annual-appeal-intro .donate-intro-copy>p:not(.eyebrow){max-width:680px;margin-bottom:18px}
 .annual-support{background:var(--white)}
 .annual-support-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,6vw,72px);align-items:start}
 .annual-support h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.02em;margin:0;max-width:470px}
+.donors-intro .annual-support-grid{display:block;max-width:760px}
+.donors-intro .annual-support-grid h2{max-width:none;margin-bottom:12px}
+.donors-intro.section-pad{padding-bottom:18px}
+.donors-intro + .donor-recognition{padding-top:18px}
+.donors-intro .annual-support-copy > p:last-child{margin-bottom:0}
 .annual-support-copy>p,.annual-support-copy li{font-size:15px;line-height:1.8;color:#5c5d56}
 .annual-support-copy>p{margin:0 0 20px}
 .annual-support-copy ul{list-style:none;margin:18px 0 22px;padding:0;border-top:1px solid var(--line)}
@@ -258,9 +293,7 @@
 
 
 
-  .donor-heading{grid-template-columns:1fr;gap:17px;margin-bottom:var(--space-heading)}
 
-  .donor-heading-copy>p:first-child{font-size:18px}
   .donor-wall-frame{padding:12px}
   .donor-wall{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:66px;gap:5px}
   .donor-stone{font-size:14px;padding:7px}
@@ -365,9 +398,30 @@
 .application-property-card .eyebrow{font-size:10px;margin:0 0 10px}
 .application-property-card .button{margin:5px 0 4px}
 .application-property-card .application-contact{font-size:13px!important;margin-top:16px!important}
+.application-property-card :is(.application-rental-photo, .application-rental-drawing) {
+  margin-bottom: 16px;
+}
+.application-rental-photo { width: min(100%, 240px); }
+.application-rental-drawing { width: min(100%, 300px); }
+.application-rental-drawing a { display: block; }
+
 .application-contact a,.preapply-steps a{color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .application-home{background:var(--cream)}
-.home-intro-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:9%;align-items:start}
+.home-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 24px clamp(24px, 4vw, 56px);
+  align-items: start;
+}
+.home-intro-image {
+  width: min(100%, 460px);
+  justify-self: end;
+}
+.home-intro-grid .home-facts { grid-column: 1 / -1; }
+@media (max-width: 680px) {
+  .home-intro-grid { grid-template-columns: minmax(0, 1fr); }
+  .home-intro-image { justify-self: start; }
+}
 .home-intro-copy .eyebrow{margin:18px 0 8px}
 .home-intro-copy>p:not(.eyebrow){font-size:15px;line-height:1.75;color:#5c5d56;max-width:480px}
 .application-status{display:inline-block;background:#e4e9e2;color:var(--green);border:1px solid #bac7b9;padding:7px 11px;font-size:11px;font-weight:700;letter-spacing:.04em}
@@ -379,9 +433,37 @@
 .home-ownership-note p{font-size:14px;line-height:1.7;color:#55564f;margin:0}
 .home-ownership-note strong{color:var(--charcoal)}
 .home-application-grid{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:start}
-.home-eligibility,.home-preapply{border-top:1px solid #c9c5bb;padding-top:var(--space-heading)}
-.home-eligibility .eyebrow,.home-preapply .eyebrow{font-size:10px;margin:0 0 11px}
-.home-eligibility h3,.home-preapply h3{margin-bottom:18px}
+.home-application-disclosure { border-top: 1px solid #c9c5bb; }
+:is(.home-application-disclosure, .giving-methods) summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 4px 16px 0;
+  list-style: none;
+  cursor: pointer;
+}
+:is(.home-application-disclosure, .giving-methods) summary::-webkit-details-marker { display: none; }
+:is(.home-application-disclosure, .giving-methods) summary:hover :is(h2, h3) { color: var(--green); }
+:is(.home-application-disclosure, .giving-methods) summary:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+:is(.home-application-disclosure, .giving-methods) summary h3 { margin: 0; }
+:is(.home-application-disclosure, .giving-methods) summary .eyebrow {
+  display: block;
+  font: 700 10px/1.5 var(--sans);
+  margin: 0 0 6px;
+}
+:is(.home-application-disclosure, .giving-methods) summary::after {
+  content: "";
+  flex: 0 0 9px;
+  height: 9px;
+  border: solid var(--green);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+:is(.home-application-disclosure, .giving-methods)[open] summary::after { transform: rotate(225deg); }
 .application-requirements,.preapply-steps{padding-left:20px;margin:0 0 24px}
 .application-requirements li,.preapply-steps li{padding-left:4px;margin:0 0 12px;font-size:14px;line-height:1.65;color:#55564f}
 .application-requirements li::marker,.preapply-steps li::marker{color:var(--clay);font-weight:700}
@@ -400,7 +482,7 @@
 .nearby-towns-copy{max-width:790px;margin:0 auto}
 .nearby-towns-copy .application-section-heading{margin-bottom:18px}
 .nearby-towns-copy>p:not(.eyebrow){max-width:680px;font-size:15px;line-height:1.75;color:#5c5d56;margin:0 0 24px}
-@media(max-width:900px){.home-intro-grid{grid-template-columns:1fr;gap:30px}.home-application-grid{grid-template-columns:1fr;gap:24px}.application-property-grid{gap:35px}}
+@media(max-width:900px){.home-application-grid{grid-template-columns:1fr;gap:24px}.application-property-grid{gap:35px}}
 @media(max-width:680px){.application-jump-links{gap:8px;margin-top:23px}.application-jump-links a{padding:10px 11px;font-size:12px}.application-property-grid{grid-template-columns:1fr;gap:32px}.home-facts{grid-template-columns:1fr 1fr}.home-facts>div{padding:13px 8px 14px 0}.home-facts dd{font-size:19px}.home-ownership-note{grid-template-columns:1fr;gap:15px}.income-limits-table{font-size:12px}.income-limits-table th,.income-limits-table td{padding:8px 5px}.nearby-towns-copy .button{max-width:100%;white-space:normal}}
 .hero-content{z-index:2}
 .hero-brand-heading{z-index:3}
@@ -627,6 +709,42 @@
   .work-project-row:nth-of-type(even) > figure { order: 0; }
 }
 
+/* The housing price chart and the separately sourced sale-price figure. */
+.prices-layout {
+  grid-template-columns: minmax(235px, .65fr) minmax(0, 1.55fr);
+  gap: clamp(24px, 4.2vw, 56px);
+}
+.prices-intro .price-highlight p {
+  margin: 0 0 8px;
+  color: var(--charcoal);
+}
+.price-highlight strong {
+  color: var(--green);
+  font-size: 1.25em;
+  white-space: nowrap;
+}
+.price-highlight small { color: #55564f; font-size: 13px; }
+.price-highlight small a { text-decoration: underline; text-underline-offset: .2em; }
+.price-chart .chart-y-labels text, .price-chart .chart-years text {
+  fill: var(--charcoal);
+  font-size: 28px;
+}
+.price-chart figcaption {
+  margin: 6px 0 0;
+  color: #55564f;
+  font-size: 12px;
+}
+@media (max-width: 960px) {
+  .prices-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
+@media (max-width: 620px) {
+  .price-chart .chart-y-labels text, .price-chart .chart-years text { font-size: 38px; }
+  .chart-y-labels text:nth-child(even), .chart-years text:nth-child(even) { display: none; }
+}
+@media (max-width: 460px) {
+  .price-chart .chart-y-labels text, .price-chart .chart-years text { font-size: 48px; }
+}
+
 /* Educational resources on Housing in Sharon. */
 .housing-resources { background: var(--white); }
 .housing-resources h2 {
@@ -652,6 +770,10 @@
 }
 .housing-plan-cover { max-width: 300px; margin: 0 auto; }
 .housing-plan-cover img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.housing-plan-link { display: block; color: var(--green); font-size: 14px; font-weight: 700; }
+.housing-plan-link > span { display: block; margin-top: 8px; text-decoration: underline; text-underline-offset: .2em; }
+.housing-plan-link:hover img { border-color: var(--green); }
+.housing-plan-link:hover > span { text-decoration-thickness: 2px; }
 .housing-resources .eyebrow { margin-bottom: 12px; }
 .housing-resources p:not(.eyebrow) { max-width: 65ch; }
 .housing-plan-cover figcaption, .housing-resources .resource-source { color: #55564f; font-size: 13px; }
@@ -660,9 +782,10 @@
 .housing-resources .resource-source a, .resource-links a { text-decoration: underline; text-underline-offset: 3px; }
 .resource-links { list-style: none; margin: 18px 0 0; padding: 0; display: flex; gap: 12px 22px; flex-wrap: wrap; align-items: center; }
 .resource-links .text-link { text-decoration: none; }
-.housing-film-frame { position: relative; aspect-ratio: 16 / 9; background: #14241a; }
+.housing-film-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; background: #14241a; }
 .housing-film-frame img, .housing-film-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
 .housing-film-frame img { object-fit: contain; }
+.housing-film-frame iframe { position: absolute; inset: 0; }
 .housing-film-load { position: absolute; inset: auto auto 12px 12px; cursor: pointer; border: 1px solid #fff; }
 .housing-film-load[hidden] { display: none; }
 @media (max-width: 680px) {
@@ -671,21 +794,22 @@
 }
 
 /* Giving methods and local contact details. */
-.donate-page .donate-intro { grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: clamp(24px, 6vw, 85px); }
-.giving-photo { margin: 0; }
-.giving-photo img { display: block; max-width: 100%; width: 100%; height: auto; }
-.giving-photo figcaption { margin-top: 10px; font-size: 12px; color: #55564f; }
 .giving-methods h2, .involved-contact h2 { font:500 var(--heading-size)/1.09 var(--serif); margin: 0 0 24px; }
+.giving-methods { padding-block: clamp(18px, 3vw, 38px); }
+.giving-methods summary h2 { margin: 0; }
+.giving-methods #ways-to-give { scroll-margin-top: 80px; }
 .giving-method { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: 18px 48px; border-top: 1px solid var(--line); max-width: 1050px; padding: var(--space-row) 0; }
 .giving-method h3 { font:500 var(--subheading-size)/1.17 var(--serif); margin: 0; }
 .giving-method p, .involved-contact p { max-width: 68ch; margin: 0 0 12px; }
 .giving-method p:last-child { margin-bottom: 0; }
 .giving-method address, .involved-contact address { font-style: normal; overflow-wrap: anywhere; }
 .giving-method a, .involved-contact a { text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; }
-.involved-contact { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 20px 50px; align-items: center; background: var(--white); }
+.involved-contact { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 12px 50px; align-items: center; background: var(--white); padding-top: 18px; }
+.involved-contact h2 { margin-bottom: 10px; }
+.involved-contact p { margin-bottom: 0; }
+.involved-contact p, .involved-contact address { line-height: 1.5; }
 @media (max-width: 740px) {
-  .donate-page .donate-intro, .giving-method, .involved-contact { grid-template-columns: minmax(0, 1fr); }
-  .giving-photo { max-width: 500px; }
+  .giving-method, .involved-contact { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* Donor names form the masonry of a row of Sharon houses. */
@@ -828,7 +952,7 @@
 .featured-copy h2 { font: 500 var(--heading-size)/1.09 var(--serif); margin: 0 0 18px; }
 
 .housing-hero-image figcaption, .project-figure figcaption,
-.news-feature-photo figcaption, .giving-photo figcaption, .housing-plan-cover figcaption,
+.news-feature-photo figcaption, .housing-plan-cover figcaption,
 .featured-image-wrap figcaption {
   color: var(--caption-color);
   font: 400 13px/1.5 var(--sans);
@@ -869,3 +993,73 @@
 @media (max-width: 760px) {
   .featured { grid-template-columns: minmax(0, 1fr); }
 }
+
+.silver-lake-row {
+  display: block;
+  max-width: 840px;
+  margin-inline: auto;
+}
+.silver-lake-intro {
+  max-width: 60ch;
+  margin: 0 auto 18px;
+  text-align: center;
+}
+.silver-lake-intro .eyebrow { margin-bottom: 12px; }
+.silver-lake-intro h3 + p {
+  margin: 10px 0 8px;
+  line-height: 1.5;
+}
+.silver-lake-gallery-full {
+  display: block;
+  background: var(--cream);
+}
+.silver-lake-gallery-full img {
+  aspect-ratio: 5 / 3;
+  object-fit: contain;
+}
+.silver-lake-caption-label:not([hidden]) {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.silver-lake-gallery-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  max-width: 540px;
+  margin: 12px auto 0;
+}
+.silver-lake-gallery-thumbnails a {
+  display: block;
+  aspect-ratio: 1;
+  padding: 2px;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+.silver-lake-gallery-thumbnails a[aria-current="true"] { border: 2px solid var(--green); }
+.silver-lake-gallery-thumbnails a:hover { border-color: var(--green); }
+.silver-lake-gallery-thumbnails img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+@media (max-width: 380px) {
+  .silver-lake-gallery-thumbnails { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.silver-lake-gallery-playback:not([hidden]) {
+  display: block;
+  margin: 0 0 8px auto;
+  padding: 6px 12px;
+  border: 1px solid var(--green);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--green);
+  font: 600 13px/1.3 var(--sans);
+  cursor: pointer;
+}
+.silver-lake-gallery-playback:hover { background: var(--cream); }
