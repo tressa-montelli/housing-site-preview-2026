@@ -236,7 +236,16 @@
 }
 
 /* Donate page and architectural donor recognition wall. */
-.donate-intro{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;background:var(--cream);padding:var(--space-intro) var(--page-gutter)}
+.donate-intro{--donate-photo-width:clamp(176px,28vw,330px);display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:24px;background:var(--cream);padding:var(--space-intro) var(--page-gutter)}
+.donate-intro-photo { width: min(100%, var(--donate-photo-width)); margin: 0; }
+.donate-intro-photo img { display: block; width: 100%; height: auto; }
+.donate-intro-photo figcaption { margin-top: 7px; font-size: 12px; color: #55564f; }
+@media (min-width: 820px) {
+  .donate-intro {
+    grid-template-columns: minmax(0, 1fr) var(--donate-photo-width);
+    column-gap: clamp(28px, 5vw, 64px);
+  }
+}
 .donate-intro-copy{max-width:740px}
 .donate-intro h1{font:500 var(--title-size)/1.04 var(--serif);letter-spacing:-.035em;margin:0 0 20px;max-width:760px}
 .donate-intro-copy>p:not(.eyebrow):not(.donate-method-note){font-size:16px;line-height:1.75;color:#5c5d56;max-width:610px;margin:0 0 27px}
@@ -259,17 +268,18 @@
 .donor-stone-wide{grid-column:span 2}
 .donor-stone-tall{grid-row:span 2}
 .donor-tone-0{--stone:#c4baa8}.donor-tone-1{--stone:#bdb29f}.donor-tone-2{--stone:#c8bead}.donor-tone-3{--stone:#b9af9e}.donor-tone-4{--stone:#c2b8a7}.donor-tone-5{--stone:#c6bcaa}
-.donate-closing{display:flex;align-items:center;justify-content:space-between;gap:40px;padding:62px max(40px,calc((100vw - 1100px)/2));background:var(--green);color:#fff}
-.donate-closing>div{max-width:700px}
+.donate-closing{padding:62px var(--page-gutter);background:var(--green);color:#fff;text-align:center}
 .donate-closing .eyebrow{margin-bottom:14px}
-.donate-closing h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.02em;margin:0 0 12px}
-.donate-closing>div>p:last-child{font-size:13px;color:#e2e5df;margin:0}
+.donate-closing h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.02em;max-width:720px;margin:0 auto 22px}
+.donate-closing .support-actions{justify-content:center;flex-wrap:wrap;gap:12px 24px}
 .donate-closing .button{white-space:nowrap}
 .annual-appeal-intro{background:var(--white);border-bottom:1px solid var(--line)}
 .annual-appeal-intro h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.025em;margin:0 0 12px}
 .annual-appeal-intro h3{font:500 var(--subheading-size)/1.2 var(--serif);letter-spacing:-.02em;margin:0 0 16px}
 .donors-intro h1{font:500 var(--title-size)/1.04 var(--serif);letter-spacing:-.035em;margin:0 0 var(--space-heading)}
-.annual-appeal-intro .donate-intro-copy>p:not(.eyebrow){max-width:680px;margin-bottom:18px}
+.annual-appeal-intro .donate-intro-copy,
+.annual-appeal-intro .donate-intro-copy>p:not(.eyebrow){max-width:none}
+.annual-appeal-intro .donate-intro-copy>p:not(.eyebrow){margin-bottom:18px}
 .annual-support{background:var(--white)}
 .annual-support h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.02em;margin:0 0 16px}
 .annual-support-grid{
@@ -325,7 +335,7 @@
   .donor-wall{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:66px;gap:5px}
   .donor-stone{font-size:14px;padding:7px}
   .donor-wall-heading,.donor-wall-footer{font-size:8px;letter-spacing:.1em}
-  .donate-closing{padding:48px 25px;align-items:flex-start;flex-direction:column;gap:24px}
+  .donate-closing{padding-block:48px}
 
 }
 
