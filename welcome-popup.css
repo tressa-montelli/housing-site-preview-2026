@@ -1,0 +1,205 @@
+html.welcome-popup-open {
+  overflow: hidden;
+}
+
+.welcome-popup {
+  --welcome-green: #2f4a3a;
+  --welcome-ink: #2b2b28;
+  --welcome-muted: #52554c;
+  --welcome-rule: #d9d5cc;
+  width: min(31rem, calc(100% - 2rem));
+  max-width: none;
+  max-height: calc(100% - 2rem);
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: #fcfbf8;
+  color: var(--welcome-ink);
+  box-shadow: 0 14px 40px rgb(20 31 24 / 18%);
+  font: 400 15px/1.5 "DM Sans", Arial, sans-serif;
+  overscroll-behavior: contain;
+}
+
+.welcome-popup::backdrop {
+  background: rgb(22 31 25 / 42%);
+}
+
+.welcome-panel {
+  position: relative;
+  padding: clamp(20px, 5vw, 32px);
+}
+
+.welcome-popup p {
+  margin: 0;
+  color: var(--welcome-muted);
+}
+
+.welcome-popup .welcome-label {
+  padding-right: 34px;
+  color: var(--welcome-green);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.welcome-popup h2,
+.welcome-popup h3 {
+  color: var(--welcome-ink);
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.welcome-popup h2 {
+  margin: 8px 0 6px;
+  font-size: clamp(30px, 5.5vw, 38px);
+}
+
+.welcome-popup h3 {
+  margin: 0 0 5px;
+  font-size: clamp(22px, 4.5vw, 26px);
+}
+
+.welcome-close {
+  position: absolute;
+  inset: 8px 8px auto auto;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--welcome-green);
+  font: 400 28px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+
+.welcome-close:hover {
+  background: #f6f1e8;
+}
+
+.welcome-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.welcome-form input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 9px 11px;
+  border: 1px solid #a5ab9e;
+  border-radius: 0;
+  background: #fff;
+  color: var(--welcome-ink);
+  font: inherit;
+  font-size: 16px;
+}
+
+.welcome-form input[aria-invalid="true"] {
+  border-color: #903c2c;
+}
+
+.welcome-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--welcome-green);
+  background: var(--welcome-green);
+  color: #fff;
+  font: 700 13px/1.35 "DM Sans", Arial, sans-serif;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.welcome-button:hover {
+  background: #21382b;
+  color: #fff;
+}
+
+.welcome-button[aria-disabled="true"] {
+  opacity: .65;
+  cursor: default;
+}
+
+.welcome-button-outline {
+  background: transparent;
+  color: var(--welcome-green);
+}
+
+.welcome-button-outline:hover {
+  background: #f6f1e8;
+  color: var(--welcome-green);
+}
+
+.welcome-popup :is(input, button, a):focus-visible {
+  outline: 2px solid #8d513c;
+  outline-offset: 3px;
+}
+
+.welcome-popup .welcome-error,
+.welcome-popup .welcome-status {
+  grid-column: 1 / -1;
+  font-size: 13px;
+}
+
+.welcome-popup .welcome-error { color: #903c2c; }
+.welcome-popup .welcome-status { color: var(--welcome-green); }
+.welcome-form :is(.welcome-error, .welcome-status):empty { position: absolute; }
+
+.welcome-popup .welcome-preview {
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+.welcome-preview a,
+.welcome-later {
+  color: var(--welcome-green);
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+
+.welcome-donation {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--welcome-rule);
+}
+
+.welcome-donation .welcome-button {
+  margin-top: 12px;
+}
+
+.welcome-later {
+  display: block;
+  min-height: 44px;
+  margin: 6px auto -8px;
+  padding: 4px 10px;
+  border: 0;
+  background: transparent;
+  font: 400 13px/1.4 "DM Sans", Arial, sans-serif;
+  cursor: pointer;
+}
+
+.welcome-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .welcome-form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

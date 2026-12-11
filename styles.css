@@ -268,22 +268,48 @@
 .annual-appeal-intro{background:var(--white);border-bottom:1px solid var(--line)}
 .annual-appeal-intro h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.025em;margin:0 0 12px}
 .annual-appeal-intro h3{font:500 var(--subheading-size)/1.2 var(--serif);letter-spacing:-.02em;margin:0 0 16px}
-.donors-intro{background:var(--cream)}
 .donors-intro h1{font:500 var(--title-size)/1.04 var(--serif);letter-spacing:-.035em;margin:0 0 var(--space-heading)}
 .annual-appeal-intro .donate-intro-copy>p:not(.eyebrow){max-width:680px;margin-bottom:18px}
 .annual-support{background:var(--white)}
-.annual-support-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,6vw,72px);align-items:start}
-.annual-support h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.02em;margin:0;max-width:470px}
-.donors-intro .annual-support-grid{display:block;max-width:760px}
-.donors-intro .annual-support-grid h2{max-width:none;margin-bottom:12px}
-.donors-intro.section-pad{padding-bottom:18px}
+.annual-support h2{font:500 var(--heading-size)/1.09 var(--serif);letter-spacing:-.02em;margin:0 0 16px}
+.annual-support-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(24px,5vw,72px);
+}
+.donors-intro.section-pad{padding-bottom:24px}
 .donors-intro + .donor-recognition{padding-top:18px}
-.donors-intro .annual-support-copy > p:last-child{margin-bottom:0}
-.annual-support-copy>p,.annual-support-copy li{font-size:15px;line-height:1.8;color:#5c5d56}
-.annual-support-copy>p{margin:0 0 20px}
-.annual-support-copy ul{list-style:none;margin:18px 0 22px;padding:0;border-top:1px solid var(--line)}
-.annual-support-copy li{position:relative;padding:14px 0 14px 22px;border-bottom:1px solid var(--line)}
-.annual-support-copy li::before{content:"";position:absolute;left:2px;top:26px;width:6px;height:6px;border-radius:50%;background:var(--clay)}
+.annual-support-copy>p,.annual-support-copy li,.donors-thanks p{
+  font-size:15px;
+  line-height:1.8;
+  color:#5c5d56;
+}
+.annual-support-copy>p{margin:0}
+.annual-support-copy ul{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:clamp(16px,3vw,32px);
+  list-style:none;
+  margin:14px 0 16px;
+  padding:0;
+  border-top:1px solid var(--line);
+}
+.annual-support-copy li{position:relative;padding:10px 0 10px 22px;border-bottom:1px solid var(--line)}
+.annual-support-copy li::before{content:"";position:absolute;left:2px;top:21px;width:6px;height:6px;border-radius:50%;background:var(--clay)}
+.donors-thanks p{margin:0}
+.donors-thanks p:first-child{
+  margin-bottom:10px;
+  font-size:clamp(22px,2.4vw,30px);
+  line-height:1.25;
+  color:var(--green);
+}
+@media(max-width:800px){
+  .annual-support-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+  .annual-support-copy ul{grid-template-columns:minmax(0,1fr)}
+}
 @media(max-width:900px){
 
 
@@ -300,7 +326,6 @@
   .donor-wall-heading,.donor-wall-footer{font-size:8px;letter-spacing:.1em}
   .donate-closing{padding:48px 25px;align-items:flex-start;flex-direction:column;gap:24px}
 
-  .annual-support-grid{grid-template-columns:1fr;gap:24px}
 }
 
 /* The recognition wall is architectural decoration, not a set of controls. */
@@ -331,7 +356,7 @@
 .donor-house-door span{font:700 12px/1 var(--sans);letter-spacing:.13em;position:relative;z-index:1}
 .donor-house-door i{position:absolute;right:13px;top:55%;width:7px;height:7px;border-radius:50%;background:#c4a568;box-shadow:inset -1px -1px 1px rgba(43,35,24,.55),0 0 0 1px rgba(228,207,157,.28)}
 .donor-house-door:hover{background:linear-gradient(90deg,#3c5a47 0%,#4a684f 48%,#375640 100%);color:#fff}
-.donor-house-caption{margin:24px 0 0;text-align:center;color:#77766f;font-size:11px;letter-spacing:.035em}
+.donor-house-caption{margin:0 0 18px;text-align:center;color:#77766f;font-size:11px;letter-spacing:.035em}
 @media(max-width:900px){
   .donor-house{max-width:100%}
   .donor-wall{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:54px;padding-bottom:148px}
@@ -347,7 +372,7 @@
   .donor-span-2,.donor-span-3{grid-column:span 2}
   .donor-house-door{width:108px;height:123px;border-width:7px;padding-bottom:14px}
   .donor-house-door span{font-size:11px}
-  .donor-house-caption{font-size:10px;line-height:1.6;margin-top:18px}
+  .donor-house-caption{font-size:10px;line-height:1.6;margin-bottom:14px}
 }
 .donor-house{margin-left:auto;margin-right:auto}
 .donor-wall{grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:51px}

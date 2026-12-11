@@ -11,8 +11,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=donors-thank-you">
+  <link rel="stylesheet" href="styles.css?v=donor-caption-above">
   <link rel="stylesheet" href="footer-layout.css">
+  <link rel="stylesheet" href="welcome-popup.css">
+  <script src="welcome-popup.js" defer></script>
 </head>
 <body class="our-donors-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,10 +30,8 @@
   <main id="main">
     <section class="annual-support donors-intro section-pad" aria-labelledby="donors-title">
       <h1 id="donors-title">Our Donors</h1>
+      <h2 id="support-title">Your Support Makes a Difference</h2>
       <div class="annual-support-grid">
-        <div>
-          <h2 id="support-title">Your Support Makes a Difference</h2>
-        </div>
         <div class="annual-support-copy">
           <p>Your generosity helps Sharon Housing Trust:</p>
           <ul>
@@ -40,8 +40,11 @@
             <li>Raise awareness of local housing needs.</li>
             <li>Strengthen the long-term vitality of our community.</li>
           </ul>
-          <p>Every contribution, no matter the size, helps us work toward a future where more individuals and families can call Sharon home.</p>
+          <a class="button" href="donate.html">Donate <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="donors-thanks">
           <p><strong>Thank you to all our donors for making this work possible.</strong></p>
+          <p>Every contribution, no matter the size, helps us work toward a future where more individuals and families can call Sharon home.</p>
         </div>
       </div>
     </section>
@@ -58,8 +61,8 @@
         </div>
       </div>
       <figure class="donor-neighborhood" aria-labelledby="donor-wall-title">
-        <div class="donor-houses" id="donor-houses"></div>
         <figcaption class="donor-house-caption">Every name is part of the structure. Your gift can help build what comes next.</figcaption>
+        <div class="donor-houses" id="donor-houses"></div>
       </figure>
     </section>
 
