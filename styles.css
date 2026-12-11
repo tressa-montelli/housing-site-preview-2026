@@ -280,6 +280,7 @@
 }
 .donors-intro.section-pad{padding-bottom:24px}
 .donors-intro + .donor-recognition{padding-top:18px}
+.our-donors-page .support-actions{flex-wrap:wrap;row-gap:12px}
 .annual-support-copy>p,.annual-support-copy li,.donors-thanks p{
   font-size:15px;
   line-height:1.8;
